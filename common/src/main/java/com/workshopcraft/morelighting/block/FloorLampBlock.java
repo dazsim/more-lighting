@@ -32,7 +32,7 @@ public class FloorLampBlock extends LightBlock {
     public static final MapCodec<FloorLampBlock> CODEC = simpleCodec(FloorLampBlock::new);
     public static final EnumProperty<DoubleBlockHalf> HALF = BlockStateProperties.DOUBLE_BLOCK_HALF;
     private static final VoxelShape LOWER = Shapes.or(Block.box(4, 0, 4, 12, 1, 12), Block.box(7, 1, 7, 9, 16, 9));
-    private static final VoxelShape UPPER = Shapes.or(Block.box(7, 0, 7, 9, 6, 9), Block.box(3, 6, 3, 13, 15, 13));
+    private static final VoxelShape UPPER = Shapes.or(Block.box(7, 0, 7, 9, 7, 9), Block.box(4, 7, 4, 12, 15, 12));
 
     public FloorLampBlock(Properties props) {
         super(props);

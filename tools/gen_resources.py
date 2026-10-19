@@ -79,10 +79,10 @@ LIGHTS = {
     },
 }
 FLOOR_LOWER = [box([4, 0, 4], [12, 1, 12], "#finish"), box([7.25, 1, 7.25], [8.75, 16, 8.75], "#finish")]
-FLOOR_UPPER = [box([7.25, 0, 7.25], [8.75, 6, 8.75], "#finish")]
-FLOOR_LIGHT = [box([3, 6, 3], [13, 14, 13], "#shade", "tn"),
-               box([3, 6, 3], [13, 6, 13], GLOW, "gd"),
-               box([4.5, 14, 4.5], [11.5, 15, 11.5], "#shade", "t")]
+FLOOR_UPPER = [box([7.25, 0, 7.25], [8.75, 7, 8.75], "#finish")]
+FLOOR_LIGHT = [box([4, 7, 4], [12, 14, 12], "#shade", "tn"),
+               box([4, 7, 4], [12, 7, 12], GLOW, "gd"),
+               box([5, 14, 5], [11, 15, 11], "#shade", "t")]
 
 def lift(boxes, dy):
     return [box([a[0], a[1] + dy, a[2]], [b[0], b[1] + dy, b[2]], t, f) for a, b, t, f in boxes]
