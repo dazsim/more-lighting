@@ -1,0 +1,60 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#finish"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        -30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -3.5,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        15,
+        2
+      ],
+      "to": [
+        14,
+        16,
+        14
+      ],
+      "faces": {
+        "down": {
+          "texture": "#finish"
+        },
+        "up": {
+          "texture": "#finish",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#finish"
+        },
+        "south": {
+          "texture": "#finish"
+        },
+        "west": {
+          "texture": "#finish"
+        },
+        "east": {
+          "texture": "#finish"
+        }
+      }
+    }
+  ]
+}

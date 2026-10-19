@@ -1,0 +1,433 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:block_state",
+        "block_state_property": "finish",
+        "cases": [
+          {
+            "when": "oak",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_oak"
+            }
+          },
+          {
+            "when": "spruce",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_spruce"
+            }
+          },
+          {
+            "when": "birch",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_birch"
+            }
+          },
+          {
+            "when": "jungle",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_jungle"
+            }
+          },
+          {
+            "when": "acacia",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_acacia"
+            }
+          },
+          {
+            "when": "dark_oak",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_dark_oak"
+            }
+          },
+          {
+            "when": "mangrove",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_mangrove"
+            }
+          },
+          {
+            "when": "cherry",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_cherry"
+            }
+          },
+          {
+            "when": "pale_oak",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_pale_oak"
+            }
+          },
+          {
+            "when": "bamboo",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_bamboo"
+            }
+          },
+          {
+            "when": "crimson",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_crimson"
+            }
+          },
+          {
+            "when": "warped",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_warped"
+            }
+          },
+          {
+            "when": "white_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_white_concrete"
+            }
+          },
+          {
+            "when": "orange_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_orange_concrete"
+            }
+          },
+          {
+            "when": "magenta_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_magenta_concrete"
+            }
+          },
+          {
+            "when": "light_blue_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_light_blue_concrete"
+            }
+          },
+          {
+            "when": "yellow_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_yellow_concrete"
+            }
+          },
+          {
+            "when": "lime_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_lime_concrete"
+            }
+          },
+          {
+            "when": "pink_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_pink_concrete"
+            }
+          },
+          {
+            "when": "gray_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_gray_concrete"
+            }
+          },
+          {
+            "when": "light_gray_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_light_gray_concrete"
+            }
+          },
+          {
+            "when": "cyan_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_cyan_concrete"
+            }
+          },
+          {
+            "when": "purple_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_purple_concrete"
+            }
+          },
+          {
+            "when": "blue_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_blue_concrete"
+            }
+          },
+          {
+            "when": "brown_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_brown_concrete"
+            }
+          },
+          {
+            "when": "green_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_green_concrete"
+            }
+          },
+          {
+            "when": "red_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_red_concrete"
+            }
+          },
+          {
+            "when": "black_concrete",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_black_concrete"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "morelighting:block/pendant_light_plain"
+        }
+      },
+      {
+        "type": "minecraft:select",
+        "property": "minecraft:block_state",
+        "block_state_property": "shade",
+        "cases": [
+          {
+            "when": "white",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 16383998
+                }
+              ]
+            }
+          },
+          {
+            "when": "orange",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 16351261
+                }
+              ]
+            }
+          },
+          {
+            "when": "magenta",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 13061821
+                }
+              ]
+            }
+          },
+          {
+            "when": "light_blue",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 3847130
+                }
+              ]
+            }
+          },
+          {
+            "when": "yellow",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 16701501
+                }
+              ]
+            }
+          },
+          {
+            "when": "lime",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 8439583
+                }
+              ]
+            }
+          },
+          {
+            "when": "pink",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 15961002
+                }
+              ]
+            }
+          },
+          {
+            "when": "gray",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 4673362
+                }
+              ]
+            }
+          },
+          {
+            "when": "light_gray",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 10329495
+                }
+              ]
+            }
+          },
+          {
+            "when": "cyan",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 1481884
+                }
+              ]
+            }
+          },
+          {
+            "when": "purple",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 8991416
+                }
+              ]
+            }
+          },
+          {
+            "when": "blue",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 3949738
+                }
+              ]
+            }
+          },
+          {
+            "when": "brown",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 8606770
+                }
+              ]
+            }
+          },
+          {
+            "when": "green",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 6192150
+                }
+              ]
+            }
+          },
+          {
+            "when": "red",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 11546150
+                }
+              ]
+            }
+          },
+          {
+            "when": "black",
+            "model": {
+              "type": "minecraft:model",
+              "model": "morelighting:block/pendant_light_on",
+              "tints": [
+                {
+                  "type": "minecraft:constant",
+                  "value": 1908001
+                }
+              ]
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "morelighting:block/pendant_light_on"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "light": "morelighting:block/diffuser_off",
+    "shade": "morelighting:block/shade",
+    "cord": "morelighting:block/cord",
+    "particle": "morelighting:block/fitting"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        7,
+        4
+      ],
+      "to": [
+        12,
+        13,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#shade",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        7,
+        4
+      ],
+      "to": [
+        12,
+        7,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#light"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        13,
+        5
+      ],
+      "to": [
+        11,
+        14,
+        11
+      ],
+      "faces": {
+        "down": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#shade",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " W ",
+    " B ",
+    "NSN"
+  ],
+  "key": {
+    "W": "#minecraft:wool",
+    "B": "morelighting:bulb",
+    "S": "minecraft:stick",
+    "N": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "morelighting:table_lamp",
+    "count": 1
+  }
+}

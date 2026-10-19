@@ -1,0 +1,252 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_plain"
+      }
+    },
+    {
+      "when": {
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_spruce"
+      }
+    },
+    {
+      "when": {
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_birch"
+      }
+    },
+    {
+      "when": {
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_jungle"
+      }
+    },
+    {
+      "when": {
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_acacia"
+      }
+    },
+    {
+      "when": {
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_dark_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_mangrove"
+      }
+    },
+    {
+      "when": {
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_cherry"
+      }
+    },
+    {
+      "when": {
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_pale_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_bamboo"
+      }
+    },
+    {
+      "when": {
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_crimson"
+      }
+    },
+    {
+      "when": {
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_warped"
+      }
+    },
+    {
+      "when": {
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_white_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_orange_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_magenta_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_yellow_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_lime_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_pink_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_cyan_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_purple_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_brown_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_green_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_red_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_black_concrete"
+      }
+    },
+    {
+      "when": {
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_on"
+      }
+    },
+    {
+      "when": {
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/downlight_off"
+      }
+    }
+  ]
+}

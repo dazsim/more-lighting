@@ -1,0 +1,204 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "light": "morelighting:block/diffuser_off",
+    "shade": "morelighting:block/shade",
+    "cord": "morelighting:block/cord",
+    "particle": "morelighting:block/fitting"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -2.5,
+        0
+      ],
+      "scale": [
+        0.36,
+        0.36,
+        0.36
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        0
+      ],
+      "scale": [
+        0.18,
+        0.18,
+        0.18
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -2,
+        0
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        1,
+        0
+      ],
+      "scale": [
+        0.2,
+        0.2,
+        0.2
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        3,
+        6,
+        3
+      ],
+      "to": [
+        13,
+        14,
+        13
+      ],
+      "faces": {
+        "up": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#shade",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        6,
+        3
+      ],
+      "to": [
+        13,
+        6,
+        13
+      ],
+      "faces": {
+        "down": {
+          "texture": "#light"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        14,
+        4.5
+      ],
+      "to": [
+        11.5,
+        15,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#shade",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#shade",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

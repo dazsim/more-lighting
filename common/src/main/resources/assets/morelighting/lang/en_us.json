@@ -1,0 +1,19 @@
+{
+  "itemGroup.morelighting": "More Lighting",
+  "block.morelighting.ceiling_light": "Ceiling Light",
+  "block.morelighting.pendant_light": "Pendant Light",
+  "block.morelighting.downlight": "Recessed Downlight",
+  "block.morelighting.strip_light": "Under-Cupboard Light",
+  "block.morelighting.wall_light": "Wall Light",
+  "block.morelighting.table_lamp": "Table Lamp",
+  "block.morelighting.floor_lamp": "Floor Lamp",
+  "item.morelighting.bulb": "Light Bulb",
+  "item.morelighting.screwdriver": "Screwdriver",
+  "tooltip.morelighting.finish": "Finish: %s",
+  "tooltip.morelighting.shade": "Shade: %s",
+  "finish.morelighting.plain": "Plain",
+  "message.morelighting.mode.both": "Switch and redstone",
+  "message.morelighting.mode.switch": "Switch only",
+  "message.morelighting.mode.redstone": "Redstone only",
+  "message.morelighting.redstone_only": "Redstone only, change it with a screwdriver"
+}

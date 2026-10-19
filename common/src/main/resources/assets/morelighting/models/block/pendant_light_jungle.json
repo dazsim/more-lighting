@@ -1,0 +1,6 @@
+{
+  "parent": "morelighting:block/template_pendant_light_housing",
+  "textures": {
+    "finish": "minecraft:block/jungle_planks"
+  }
+}

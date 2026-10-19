@@ -1,0 +1,544 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "half": "lower",
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_plain"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_oak"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_spruce"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_birch"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_jungle"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_acacia"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_dark_oak"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_mangrove"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_cherry"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_pale_oak"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_bamboo"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_crimson"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_warped"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_white_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_orange_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_magenta_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_yellow_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_lime_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_pink_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_cyan_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_purple_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_brown_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_green_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_red_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "lower",
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_lower_black_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_plain"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_oak"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_spruce"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_birch"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_jungle"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_acacia"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_dark_oak"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_mangrove"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_cherry"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_pale_oak"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_bamboo"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_crimson"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_warped"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_white_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_orange_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_magenta_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_yellow_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_lime_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_pink_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_cyan_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_purple_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_brown_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_green_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_red_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_black_concrete"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_on"
+      }
+    },
+    {
+      "when": {
+        "half": "upper",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/floor_lamp_upper_off"
+      }
+    }
+  ]
+}

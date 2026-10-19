@@ -1,0 +1,6 @@
+{
+  "parent": "morelighting:block/template_downlight_housing",
+  "textures": {
+    "finish": "minecraft:block/warped_planks"
+  }
+}

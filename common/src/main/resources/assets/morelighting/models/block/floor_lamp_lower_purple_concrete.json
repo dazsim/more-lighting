@@ -1,0 +1,6 @@
+{
+  "parent": "morelighting:block/template_floor_lamp_lower_housing",
+  "textures": {
+    "finish": "minecraft:block/purple_concrete"
+  }
+}

@@ -1,0 +1,1213 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north",
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_plain"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_oak"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_spruce"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_birch"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_jungle"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_acacia"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_dark_oak"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_mangrove"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cherry"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pale_oak"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_bamboo"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_crimson"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_warped"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_white_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_orange_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_magenta_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_yellow_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_lime_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pink_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cyan_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_purple_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_brown_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_green_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_red_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_black_concrete"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_on"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_off"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_plain",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_oak",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_spruce",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_birch",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_jungle",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_acacia",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_dark_oak",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_mangrove",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cherry",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pale_oak",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_bamboo",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_crimson",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_warped",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_white_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_orange_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_magenta_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_blue_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_yellow_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_lime_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pink_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_gray_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_gray_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cyan_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_purple_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_blue_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_brown_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_green_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_red_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_black_concrete",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_on",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_off",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_plain",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_oak",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_spruce",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_birch",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_jungle",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_acacia",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_dark_oak",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_mangrove",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cherry",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pale_oak",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_bamboo",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_crimson",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_warped",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_white_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_orange_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_magenta_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_blue_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_yellow_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_lime_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pink_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_gray_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_gray_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cyan_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_purple_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_blue_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_brown_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_green_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_red_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_black_concrete",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_on",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_off",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_plain",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_oak",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_spruce",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_birch",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_jungle",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_acacia",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_dark_oak",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_mangrove",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cherry",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pale_oak",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_bamboo",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_crimson",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_warped",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_white_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_orange_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_magenta_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_blue_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_yellow_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_lime_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_pink_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_gray_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_light_gray_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_cyan_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_purple_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_blue_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_brown_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_green_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_red_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_black_concrete",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_on",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/wall_light_off",
+        "y": 270
+      }
+    }
+  ]
+}

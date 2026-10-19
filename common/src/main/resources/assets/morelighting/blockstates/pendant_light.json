@@ -1,0 +1,252 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_plain"
+      }
+    },
+    {
+      "when": {
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_spruce"
+      }
+    },
+    {
+      "when": {
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_birch"
+      }
+    },
+    {
+      "when": {
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_jungle"
+      }
+    },
+    {
+      "when": {
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_acacia"
+      }
+    },
+    {
+      "when": {
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_dark_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_mangrove"
+      }
+    },
+    {
+      "when": {
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_cherry"
+      }
+    },
+    {
+      "when": {
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_pale_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_bamboo"
+      }
+    },
+    {
+      "when": {
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_crimson"
+      }
+    },
+    {
+      "when": {
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_warped"
+      }
+    },
+    {
+      "when": {
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_white_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_orange_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_magenta_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_yellow_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_lime_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_pink_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_cyan_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_purple_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_brown_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_green_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_red_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_black_concrete"
+      }
+    },
+    {
+      "when": {
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_on"
+      }
+    },
+    {
+      "when": {
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/pendant_light_off"
+      }
+    }
+  ]
+}

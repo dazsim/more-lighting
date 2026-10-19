@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NNN",
+    "PBP"
+  ],
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "P": "minecraft:glass_pane",
+    "B": "morelighting:bulb"
+  },
+  "result": {
+    "id": "morelighting:ceiling_light",
+    "count": 1
+  }
+}

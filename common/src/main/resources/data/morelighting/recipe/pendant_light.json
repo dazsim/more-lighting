@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "S",
+    "B",
+    "W"
+  ],
+  "key": {
+    "S": "minecraft:string",
+    "B": "morelighting:bulb",
+    "W": "#minecraft:wool"
+  },
+  "result": {
+    "id": "morelighting:pendant_light",
+    "count": 1
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "finish": "plain"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_plain"
+      }
+    },
+    {
+      "when": {
+        "finish": "oak"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "spruce"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_spruce"
+      }
+    },
+    {
+      "when": {
+        "finish": "birch"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_birch"
+      }
+    },
+    {
+      "when": {
+        "finish": "jungle"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_jungle"
+      }
+    },
+    {
+      "when": {
+        "finish": "acacia"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_acacia"
+      }
+    },
+    {
+      "when": {
+        "finish": "dark_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_dark_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "mangrove"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_mangrove"
+      }
+    },
+    {
+      "when": {
+        "finish": "cherry"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_cherry"
+      }
+    },
+    {
+      "when": {
+        "finish": "pale_oak"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_pale_oak"
+      }
+    },
+    {
+      "when": {
+        "finish": "bamboo"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_bamboo"
+      }
+    },
+    {
+      "when": {
+        "finish": "crimson"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_crimson"
+      }
+    },
+    {
+      "when": {
+        "finish": "warped"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_warped"
+      }
+    },
+    {
+      "when": {
+        "finish": "white_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_white_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "orange_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_orange_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "magenta_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_magenta_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "light_blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_light_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "yellow_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_yellow_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "lime_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_lime_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "pink_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_pink_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "light_gray_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_light_gray_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "cyan_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_cyan_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "purple_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_purple_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "blue_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_blue_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "brown_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_brown_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "green_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_green_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "red_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_red_concrete"
+      }
+    },
+    {
+      "when": {
+        "finish": "black_concrete"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_black_concrete"
+      }
+    },
+    {
+      "when": {
+        "lit": "true"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_on"
+      }
+    },
+    {
+      "when": {
+        "lit": "false"
+      },
+      "apply": {
+        "model": "morelighting:block/table_lamp_off"
+      }
+    }
+  ]
+}

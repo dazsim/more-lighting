@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "authors": [
+        "${mod_author}"
+    ],
+    "license": "${license}",
+    "environment": "*",
+    "accessWidener": "morelighting.accesswidener",
+    "entrypoints": {
+        "client": [
+            "com.workshopcraft.morelighting.fabric.MoreLightingFabricClient"
+        ],
+        "main": [
+            "com.workshopcraft.morelighting.fabric.MoreLightingFabric"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": "${fabric_minecraft_range}",
+        "java": ">=${java_version}"
+    },
+    "suggests": {
+        "morestorage": "*"
+    }
+}
+  

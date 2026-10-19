@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "morestorage:screwdriver",
+      "required": false
+    },
+    {
+      "id": "morelighting:screwdriver",
+      "required": false
+    }
+  ]
+}

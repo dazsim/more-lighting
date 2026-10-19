@@ -1,0 +1,6 @@
+{
+  "parent": "morelighting:block/template_table_lamp_housing",
+  "textures": {
+    "finish": "minecraft:block/gray_concrete"
+  }
+}

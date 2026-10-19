@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NNN",
+    "RBR"
+  ],
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "R": "minecraft:redstone",
+    "B": "morelighting:bulb"
+  },
+  "result": {
+    "id": "morelighting:strip_light",
+    "count": 4
+  }
+}
