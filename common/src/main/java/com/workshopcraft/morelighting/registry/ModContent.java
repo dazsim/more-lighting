@@ -127,6 +127,10 @@ public final class ModContent {
         r.accept(MoreLighting.id("main"), TAB);
     }
 
+    public static Block[] shadedBlocks() {
+        return BLOCKS.values().stream().filter(b -> b.defaultBlockState().hasProperty(LightBlock.SHADE)).toArray(Block[]::new);
+    }
+
     public static <T> BiConsumer<Identifier, T> direct(Registry<? super T> registry) {
         return (id, value) -> Registry.register(registry, id, value);
     }

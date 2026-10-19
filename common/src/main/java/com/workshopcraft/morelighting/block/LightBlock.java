@@ -160,10 +160,23 @@ public abstract class LightBlock extends BaseEntityBlock {
         return InteractionResult.SUCCESS;
     }
 
+    // sneaking with an item skips useItemOn, so both loaders call this from their use block event
+    public static boolean unscrew(Level level, BlockPos pos, Player player, ItemStack held) {
+        if (!player.isSecondaryUseActive() || !held.is(ModContent.SCREWDRIVERS) || !player.mayBuild()) return false;
+        BlockState state = level.getBlockState(pos);
+        if (!(state.getBlock() instanceof LightBlock light)) return false;
+        if (!level.isClientSide()) light.takeDown(level, state, pos, player);
+        return true;
+    }
+
+    private void takeDown(Level level, BlockState state, BlockPos pos, Player player) {
+        level.playSound(null, pos, SoundEvents.CROSSBOW_LOADING_MIDDLE.value(), SoundSource.BLOCKS, 0.5F, 1.3F);
+        level.destroyBlock(root(state, pos), !player.preventsBlockDrops(), player);
+    }
+
     private void screwdriver(Level level, BlockState state, BlockPos pos, Player player) {
         if (player.isSecondaryUseActive()) {
-            level.playSound(null, pos, SoundEvents.CROSSBOW_LOADING_MIDDLE.value(), SoundSource.BLOCKS, 0.5F, 1.3F);
-            level.destroyBlock(root(state, pos), !player.preventsBlockDrops(), player);
+            takeDown(level, state, pos, player);
             return;
         }
         LightBlockEntity be = entity(level, state, pos);
