@@ -20,7 +20,7 @@ versionRange = "${minecraft_version_range}"
 ordering = "NONE"
 side = "BOTH"
 [[dependencies.${mod_id}]]
-modId = "morestorage"
+modId = "muchmorestorage"
 type = "optional"
 versionRange = "*"
 ordering = "NONE"

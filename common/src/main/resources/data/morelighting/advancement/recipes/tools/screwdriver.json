@@ -4,7 +4,7 @@
       "type": "neoforge:not",
       "value": {
         "type": "neoforge:mod_loaded",
-        "modid": "morestorage"
+        "modid": "muchmorestorage"
       }
     }
   ],
@@ -14,7 +14,7 @@
       "value": {
         "condition": "fabric:all_mods_loaded",
         "values": [
-          "morestorage"
+          "muchmorestorage"
         ]
       }
     }

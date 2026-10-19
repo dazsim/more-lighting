@@ -221,8 +221,8 @@ def gen_loot():
 
 # the screwdriver recipe only exists when More Storage is not installed
 SCREWDRIVER_CONDITIONS = {
-    "neoforge:conditions": [{"type": "neoforge:not", "value": {"type": "neoforge:mod_loaded", "modid": "morestorage"}}],
-    "fabric:load_conditions": [{"condition": "fabric:not", "value": {"condition": "fabric:all_mods_loaded", "values": ["morestorage"]}}],
+    "neoforge:conditions": [{"type": "neoforge:not", "value": {"type": "neoforge:mod_loaded", "modid": "muchmorestorage"}}],
+    "fabric:load_conditions": [{"condition": "fabric:not", "value": {"condition": "fabric:all_mods_loaded", "values": ["muchmorestorage"]}}],
 }
 
 RECIPES = {
@@ -260,7 +260,7 @@ def gen_recipes():
 
 def gen_tags():
     write(f"{RES}/data/c/tags/item/tools/screwdriver.json", {"values": [
-        {"id": "morestorage:screwdriver", "required": False}, {"id": "morelighting:screwdriver", "required": False}]})
+        {"id": "muchmorestorage:screwdriver", "required": False}, {"id": "morelighting:screwdriver", "required": False}]})
 
 def gen_lang():
     names = {"ceiling_light": "Ceiling Light", "pendant_light": "Pendant Light", "downlight": "Recessed Downlight",

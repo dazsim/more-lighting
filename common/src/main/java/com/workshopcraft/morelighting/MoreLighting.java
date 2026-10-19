@@ -4,7 +4,7 @@ import net.minecraft.resources.Identifier;
 
 public final class MoreLighting {
     public static final String MOD_ID = "morelighting";
-    public static final String MORE_STORAGE = "morestorage";
+    public static final String MORE_STORAGE = "muchmorestorage";
 
     private MoreLighting() {}
 

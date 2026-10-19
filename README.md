@@ -1,6 +1,6 @@
 # More Lighting
 
-Lights for kitchens and houses, made to sit next to More Storage cupboards.
+Lights for kitchens and houses, made to sit next to Much More Storage cupboards.
 
 ## Lights
 
@@ -18,7 +18,7 @@ All of them need a Light Bulb (glass pane, glowstone dust and an iron nugget, ma
 
 ## Finishes
 
-Lights are crafted plain. Use planks or concrete on a placed light to give it that finish (every vanilla wood and all sixteen concrete colours, the same set as More Storage). Pendants, table lamps and floor lamps also take dye on the shade. Dye only colours the shade, the light itself stays white.
+Lights are crafted plain. Use planks or concrete on a placed light to give it that finish (every vanilla wood and all sixteen concrete colours, the same set as Much More Storage). Pendants, table lamps and floor lamps also take dye on the shade. Dye only colours the shade, the light itself stays white.
 
 Breaking a light drops it with its finish and shade, so it places back the same.
 
@@ -31,8 +31,8 @@ Breaking a light drops it with its finish and shade, so it places back the same.
 
 ## Screwdriver
 
-If More Storage is installed its screwdriver works on the lights and there is no second one. Without More Storage, More Lighting adds the same screwdriver (iron ingot over a stick). Any item in the `c:tools/screwdriver` tag works.
+If Much More Storage is installed its screwdriver works on the lights and there is no second one. Without Much More Storage, More Lighting adds the same screwdriver (iron ingot over a stick). Any item in the `c:tools/screwdriver` tag works.
 
-Minecraft 26.1 to 26.1.2, NeoForge and Fabric. More Storage is optional.
+Minecraft 26.1 to 26.1.2, NeoForge and Fabric. Much More Storage is optional.
 
 Build with `./gradlew build`. Textures are drawn by `python3 tools/gen_textures.py` and the json files are made by `python3 tools/gen_resources.py`.
