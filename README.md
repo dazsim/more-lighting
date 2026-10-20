@@ -13,12 +13,23 @@ Lights for kitchens and houses, made to sit next to Much More Storage cupboards.
 | Wall Light | on the side of a block | 10 |
 | Table Lamp | on top of a block | 10 |
 | Under-Cupboard Light | under any solid block, along the front edge | 8 |
+| Floor Light | a full block, use it as flooring | 15 |
 
 All of them need a Light Bulb (glass pane, glowstone dust and an iron nugget, makes two).
 
+## Floor Light
+
+A framed glowing floor panel for factories and workshops. It is a full solid block, so you can walk on it and put blocks, torches, rails, chests and so on on top of it. Mine it with a pickaxe.
+
+- Eight iron nuggets around a Light Bulb makes four.
+- Eight floor lights of any colour around a dye makes eight of that colour. White dye takes them back to the plain panel.
+- Dye also works on a placed floor light.
+- Only the glowing panel takes the colour, the light itself stays white.
+- It switches with an empty hand. Holding anything else places or uses that item as normal, so building on a floor stays easy. Redstone and the screwdriver work the same as on the other lights.
+
 ## Finishes
 
-Lights are crafted plain. Use planks or concrete on a placed light to give it that finish (every vanilla wood and all sixteen concrete colours, the same set as Much More Storage). Pendants, table lamps and floor lamps also take dye on the shade. Dye only colours the shade, the light itself stays white.
+Lights are crafted plain. The floor light has no finish, see above. Use planks or concrete on a placed light to give it that finish (every vanilla wood and all sixteen concrete colours, the same set as Much More Storage). Pendants, table lamps and floor lamps also take dye on the shade. Dye only colours the shade, the light itself stays white.
 
 Breaking a light drops it with its finish and shade, so it places back the same.
 

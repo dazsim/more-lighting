@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "FFF",
+    "FDF",
+    "FFF"
+  ],
+  "key": {
+    "F": "morelighting:floor_light",
+    "D": "minecraft:white_dye"
+  },
+  "result": {
+    "id": "morelighting:floor_light",
+    "count": 8
+  },
+  "group": "morelighting:dyed_floor_light"
+}

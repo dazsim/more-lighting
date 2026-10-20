@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NNN",
+    "NBN",
+    "NNN"
+  ],
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "B": "morelighting:bulb"
+  },
+  "result": {
+    "id": "morelighting:floor_light",
+    "count": 4
+  }
+}

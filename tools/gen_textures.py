@@ -146,6 +146,66 @@ def screwdriver():
     px[14, 1] = OUTLINE
     return im
 
+def floor_top():
+    # iron frame round the panel, lit from the top left like vanilla, small bolt in each corner
+    im = speckle("floor_top", ["b2b2b2", "aaaaaa", "b9b9b9", "a2a2a2"], [0.55, 0.25, 0.12, 0.08])
+    px = im.load()
+    for i in range(16):
+        px[i, 0] = hexc("d2d2d2")
+        px[0, i] = hexc("d2d2d2")
+        px[i, 15] = hexc("6e6e6e")
+        px[15, i] = hexc("6e6e6e")
+    px[0, 15] = hexc("9a9a9a")
+    px[15, 0] = hexc("9a9a9a")
+    for x, y in [(1, 1), (14, 1), (1, 14), (14, 14)]:
+        px[x, y] = hexc("5c5c5c")
+    for x in range(2, 14):
+        for y in range(2, 14):
+            px[x, y] = hexc("4a4a4a")
+    return im
+
+def floor_side():
+    # frame lip on top, then a darker steel plate down to the floor
+    im = speckle("floor_side", ["8f8f8f", "989898", "868686", "9e9e9e"], [0.5, 0.25, 0.15, 0.1])
+    px = im.load()
+    for x in range(16):
+        px[x, 0] = hexc("d2d2d2")
+        px[x, 1] = hexc("adadad")
+        px[x, 2] = hexc("6a6a6a")
+        px[x, 15] = hexc("5e5e5e")
+    for y in range(3, 15):
+        px[0, y] = hexc("a4a4a4")
+        px[15, y] = hexc("6e6e6e")
+    for x in (3, 12):
+        px[x, 8] = hexc("5c5c5c")
+        px[x, 7] = hexc("b0b0b0")
+    return im
+
+def floor_bottom():
+    return speckle("floor_bottom", ["828282", "8a8a8a", "7a7a7a", "929292"], [0.5, 0.25, 0.15, 0.1])
+
+def floor_glow(lit):
+    # frosted panel, near white so dye tints it cleanly, shadowed under the top and left lip
+    im = img()
+    px = im.load()
+    rng = random.Random("floor_glow" + str(lit))
+    for x in range(16):
+        for y in range(16):
+            d = max(abs(x - 7.5), abs(y - 7.5)) / 5.5
+            if lit:
+                base = (254 - 6 * d, 252 - 7 * d, 244 - 9 * d)
+            else:
+                base = (184 - 8 * d, 183 - 8 * d, 178 - 8 * d)
+            k = 1.0
+            inside = 2 <= x <= 13 and 2 <= y <= 13
+            if inside and (x == 2 or y == 2):
+                k = 0.84 if lit else 0.8
+            elif inside and (x == 13 or y == 13):
+                k = 0.93
+            n = rng.choice([0, 0, -7, -4, -3, 3, 4])
+            px[x, y] = tuple(max(0, min(255, int(v * k) + n)) for v in base) + (255,)
+    return im
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     fitting().save(f"{OUT}/fitting.png")
@@ -153,6 +213,11 @@ def main():
     diffuser(False).save(f"{OUT}/diffuser_off.png")
     shade().save(f"{OUT}/shade.png")
     cord().save(f"{OUT}/cord.png")
+    floor_top().save(f"{OUT}/floor_light_top.png")
+    floor_side().save(f"{OUT}/floor_light_side.png")
+    floor_bottom().save(f"{OUT}/floor_light_bottom.png")
+    floor_glow(True).save(f"{OUT}/floor_light_glow_on.png")
+    floor_glow(False).save(f"{OUT}/floor_light_glow_off.png")
     os.makedirs(ITEMS, exist_ok=True)
     bulb_item().save(f"{ITEMS}/bulb.png")
     # identical to the More Storage one, only used when that mod is missing

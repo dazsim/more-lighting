@@ -151,6 +151,47 @@ def gen_models():
             for lit in (True, False):
                 write(f"{models}/{name}_{'on' if lit else 'off'}.json", model(light, light_textures(lit), disp, lit))
 
+# full block: iron body, a 2px frame round the top and a tinted glowing panel in it
+FLOOR_FRAME = [([0, 15, 0], [16, 16, 2], "north"), ([0, 15, 14], [16, 16, 16], "south"),
+               ([0, 15, 2], [2, 16, 14], "west"), ([14, 15, 2], [16, 16, 14], "east")]
+
+def floor_light_model(lit):
+    sides = {f: {"texture": "#side", "cullface": f} for f in ("north", "south", "west", "east")}
+    els = [{"from": [0, 0, 0], "to": [16, 15, 16], "faces": dict(sides, down={"texture": "#bottom", "cullface": "down"})}]
+    for a, b, edge in FLOOR_FRAME:
+        faces = {"up": {"texture": "#top", "cullface": "up"}}
+        for f in ("north", "south", "west", "east"):
+            touches = {"north": a[2] == 0, "south": b[2] == 16, "west": a[0] == 0, "east": b[0] == 16}[f]
+            if touches:
+                faces[f] = {"texture": "#side", "cullface": f}
+        els.append({"from": a, "to": b, "faces": faces})
+    glow = {"from": [2, 15, 2], "to": [14, 16, 14], "faces": {"up": {"texture": "#glow", "tintindex": 0, "cullface": "up"}}}
+    if lit:
+        glow["light_emission"] = 15
+        glow["shade"] = False
+    els.append(glow)
+    tex = {"top": f"{NS}:block/floor_light_top", "side": f"{NS}:block/floor_light_side", "bottom": f"{NS}:block/floor_light_bottom",
+           "glow": f"{NS}:block/floor_light_glow_{'on' if lit else 'off'}", "particle": f"{NS}:block/floor_light_top"}
+    return {"parent": "minecraft:block/block", "textures": tex, "elements": els}
+
+def gen_floor_light():
+    for lit in (True, False):
+        write(f"{ASSETS}/models/block/floor_light_{'on' if lit else 'off'}.json", floor_light_model(lit))
+    write(f"{ASSETS}/blockstates/floor_light.json", {"variants": {
+        "lit=true": {"model": f"{NS}:block/floor_light_on"}, "lit=false": {"model": f"{NS}:block/floor_light_off"}}})
+    on = {"type": "minecraft:model", "model": f"{NS}:block/floor_light_on"}
+    write(f"{ASSETS}/items/floor_light.json", {"model": {"type": "minecraft:select", "property": "minecraft:block_state",
+          "block_state_property": "shade",
+          "cases": [{"when": c, "model": dict(on, tints=[{"type": "minecraft:constant", "value": DYE_RGB[c]}])} for c in COLOURS if c != "white"],
+          "fallback": on}})
+    block = f"{NS}:floor_light"
+    write(f"{DATA}/loot_table/blocks/floor_light.json", {"type": "minecraft:block", "pools": [{"rolls": 1, "bonus_rolls": 0,
+          "entries": [{"type": "minecraft:item", "name": block, "functions": [{"function": "minecraft:copy_state", "block": block,
+              "properties": ["shade"], "conditions": [{"condition": "minecraft:inverted", "term": {"condition": "minecraft:block_state_property",
+              "block": block, "properties": {"shade": "none"}}}]}]}],
+          "conditions": [{"condition": "minecraft:survives_explosion"}]}], "random_sequence": f"{NS}:blocks/floor_light"})
+    write(f"{RES}/data/minecraft/tags/block/mineable/pickaxe.json", {"values": [block]})
+
 def gen_blockstates():
     out = f"{ASSETS}/blockstates"
     shutil.rmtree(out, ignore_errors=True)
@@ -235,20 +276,30 @@ RECIPES = {
     "table_lamp": ([" W ", " B ", "NSN"], {"W": "#minecraft:wool", "B": "morelighting:bulb", "S": "minecraft:stick", "N": "minecraft:iron_nugget"}, 1, None),
     "floor_lamp": (["WBW", " S ", "NSN"], {"W": "#minecraft:wool", "B": "morelighting:bulb", "S": "minecraft:stick", "N": "minecraft:iron_nugget"}, 1, None),
     "screwdriver": (["I", "S"], {"I": "#c:ingots/iron", "S": "minecraft:stick"}, 1, None),
+    "floor_light": (["NNN", "NBN", "NNN"], {"N": "minecraft:iron_nugget", "B": "morelighting:bulb"}, 4, None),
 }
+# eight floor lights of any colour round a dye, white dye gives the plain panel back
+for c in COLOURS:
+    RECIPES[f"{c}_floor_light"] = (["FFF", "FDF", "FFF"], {"F": "morelighting:floor_light", "D": f"minecraft:{c}_dye"}, 8,
+                                   "morelighting:floor_light", "floor_light", None if c == "white" else c)
 
 def gen_recipes():
     out = f"{DATA}/recipe"
     adv = f"{DATA}/advancement/recipes"
     shutil.rmtree(out, ignore_errors=True)
     shutil.rmtree(adv, ignore_errors=True)
-    for name, (pattern, key, count, unlock) in RECIPES.items():
+    for name, (pattern, key, count, unlock, *dyed) in RECIPES.items():
+        result_id, shade = dyed if dyed else (name, None)
         category = "equipment" if name == "screwdriver" else "misc" if name == "bulb" else "building"
         group = "tools" if name == "screwdriver" else "misc" if name == "bulb" else "building_blocks"
         extra = SCREWDRIVER_CONDITIONS if name == "screwdriver" else {}
         recipe = dict(extra)
         recipe.update({"type": "minecraft:crafting_shaped", "category": category, "pattern": pattern, "key": key,
-                       "result": {"id": f"{NS}:{name}", "count": count}})
+                       "result": {"id": f"{NS}:{result_id}", "count": count}})
+        if dyed:
+            recipe["group"] = f"{NS}:dyed_floor_light"
+        if shade:
+            recipe["result"]["components"] = {"minecraft:block_state": {"shade": shade}}
         write(f"{out}/{name}.json", recipe)
         item = unlock or f"{NS}:bulb"
         a = dict(extra)
@@ -264,7 +315,7 @@ def gen_tags():
 
 def gen_lang():
     names = {"ceiling_light": "Ceiling Light", "pendant_light": "Pendant Light", "downlight": "Recessed Downlight",
-             "strip_light": "Under-Cupboard Light", "wall_light": "Wall Light", "table_lamp": "Table Lamp", "floor_lamp": "Floor Lamp"}
+             "strip_light": "Under-Cupboard Light", "wall_light": "Wall Light", "table_lamp": "Table Lamp", "floor_lamp": "Floor Lamp", "floor_light": "Floor Light"}
     lang = {"itemGroup.morelighting": "More Lighting"}
     for k, v in names.items():
         lang[f"block.{NS}.{k}"] = v
@@ -273,6 +324,7 @@ def gen_lang():
         f"item.{NS}.screwdriver": "Screwdriver",
         "tooltip.morelighting.finish": "Finish: %s",
         "tooltip.morelighting.shade": "Shade: %s",
+        "tooltip.morelighting.colour": "Colour: %s",
         "finish.morelighting.plain": "Plain",
         "message.morelighting.mode.both": "Switch and redstone",
         "message.morelighting.mode.switch": "Switch only",
@@ -288,3 +340,4 @@ gen_loot()
 gen_recipes()
 gen_tags()
 gen_lang()
+gen_floor_light()

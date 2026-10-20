@@ -5,6 +5,7 @@ import com.workshopcraft.morelighting.block.CeilingLightBlock;
 import com.workshopcraft.morelighting.block.DownlightBlock;
 import com.workshopcraft.morelighting.block.Finish;
 import com.workshopcraft.morelighting.block.FloorLampBlock;
+import com.workshopcraft.morelighting.block.FloorLightBlock;
 import com.workshopcraft.morelighting.block.LightBlock;
 import com.workshopcraft.morelighting.block.LightBlockEntity;
 import com.workshopcraft.morelighting.block.PendantLightBlock;
@@ -51,7 +52,8 @@ public final class ModContent {
             new Type("strip_light", StripLightBlock::new, 8, false),
             new Type("wall_light", WallLightBlock::new, 10, false),
             new Type("table_lamp", TableLampBlock::new, 10, true),
-            new Type("floor_lamp", FloorLampBlock::new, 12, true));
+            new Type("floor_lamp", FloorLampBlock::new, 12, true),
+            new Type("floor_light", FloorLightBlock::new, 15, true));
 
     public static final Map<String, LightBlock> BLOCKS = new LinkedHashMap<>();
     public static final Map<String, LightItem> ITEMS = new LinkedHashMap<>();
@@ -71,13 +73,14 @@ public final class ModContent {
     public static void registerBlocks(BiConsumer<Identifier, Block> r) {
         for (Type t : TYPES) {
             Identifier id = MoreLighting.id(t.name);
-            LightBlock block = t.make.apply(BlockBehaviour.Properties.of()
+            BlockBehaviour.Properties props = BlockBehaviour.Properties.of()
                     .setId(ResourceKey.create(Registries.BLOCK, id))
                     .mapColor(MapColor.METAL)
-                    .strength(0.5F)
-                    .noOcclusion()
-                    .pushReaction(PushReaction.DESTROY)
-                    .lightLevel(s -> light(s, t.light)));
+                    .lightLevel(s -> light(s, t.light));
+            // the floor light is a full block you walk on, the rest are small fittings
+            if (t.name.equals("floor_light")) props.strength(1.5F, 6.0F);
+            else props.strength(0.5F).noOcclusion().pushReaction(PushReaction.DESTROY);
+            LightBlock block = t.make.apply(props);
             BLOCKS.put(t.name, block);
             r.accept(id, block);
         }
@@ -113,6 +116,9 @@ public final class ModContent {
             {"floor_lamp", Finish.BIRCH, Shade.NONE}, {"floor_lamp", Finish.GRAY_CONCRETE, Shade.RED},
             {"strip_light", Finish.WHITE_CONCRETE, Shade.NONE}, {"downlight", Finish.BLACK_CONCRETE, Shade.NONE}};
 
+    private static final Shade[] FLOOR_COLOURS = {Shade.LIGHT_GRAY, Shade.GRAY, Shade.BLACK, Shade.BROWN, Shade.RED, Shade.ORANGE,
+            Shade.YELLOW, Shade.LIME, Shade.GREEN, Shade.CYAN, Shade.LIGHT_BLUE, Shade.BLUE, Shade.PURPLE, Shade.MAGENTA, Shade.PINK};
+
     public static void registerCreativeTabs(BiConsumer<Identifier, CreativeModeTab> r) {
         TAB = CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0)
                 .title(Component.translatable("itemGroup." + MoreLighting.MOD_ID))
@@ -122,6 +128,7 @@ public final class ModContent {
                     if (SCREWDRIVER != null) out.accept(SCREWDRIVER);
                     ITEMS.values().forEach(out::accept);
                     for (Object[] e : EXAMPLES) out.accept(LightItem.finished(ITEMS.get((String) e[0]), (Finish) e[1], (Shade) e[2]));
+                    for (Shade c : FLOOR_COLOURS) out.accept(LightItem.coloured(ITEMS.get("floor_light"), c));
                 })
                 .build();
         r.accept(MoreLighting.id("main"), TAB);

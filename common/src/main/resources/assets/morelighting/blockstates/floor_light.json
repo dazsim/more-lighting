@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=true": {
+      "model": "morelighting:block/floor_light_on"
+    },
+    "lit=false": {
+      "model": "morelighting:block/floor_light_off"
+    }
+  }
+}

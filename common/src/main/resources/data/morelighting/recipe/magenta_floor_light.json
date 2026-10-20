@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "FFF",
+    "FDF",
+    "FFF"
+  ],
+  "key": {
+    "F": "morelighting:floor_light",
+    "D": "minecraft:magenta_dye"
+  },
+  "result": {
+    "id": "morelighting:floor_light",
+    "count": 8,
+    "components": {
+      "minecraft:block_state": {
+        "shade": "magenta"
+      }
+    }
+  },
+  "group": "morelighting:dyed_floor_light"
+}

@@ -26,13 +26,18 @@ public class LightItem extends BlockItem {
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext ctx, TooltipDisplay display, Consumer<Component> lines, TooltipFlag flag) {
         BlockItemStateProperties props = stack.getOrDefault(DataComponents.BLOCK_STATE, BlockItemStateProperties.EMPTY);
-        Finish finish = props.get(LightBlock.FINISH);
-        if (finish == null) finish = Finish.PLAIN;
-        lines.accept(Component.translatable("tooltip.morelighting.finish", Component.translatable(finish.translationKey())).withStyle(ChatFormatting.GRAY));
+        boolean hasFinish = getBlock().defaultBlockState().hasProperty(LightBlock.FINISH);
+        if (hasFinish) {
+            Finish finish = props.get(LightBlock.FINISH);
+            if (finish == null) finish = Finish.PLAIN;
+            lines.accept(Component.translatable("tooltip.morelighting.finish", Component.translatable(finish.translationKey())).withStyle(ChatFormatting.GRAY));
+        }
         if (!shaded) return;
         Shade shade = props.get(LightBlock.SHADE);
-        if (shade == null || shade.dye() == null) return;
-        lines.accept(Component.translatable("tooltip.morelighting.shade", Component.translatable("color.minecraft." + shade.getSerializedName())).withStyle(ChatFormatting.GRAY));
+        String key = hasFinish ? "tooltip.morelighting.shade" : "tooltip.morelighting.colour";
+        String colour = shade == null || shade.dye() == null ? (hasFinish ? null : "white") : shade.getSerializedName();
+        if (colour == null) return;
+        lines.accept(Component.translatable(key, Component.translatable("color.minecraft." + colour)).withStyle(ChatFormatting.GRAY));
     }
 
     public static ItemStack finished(BlockItem item, Finish finish, Shade shade) {
@@ -40,6 +45,12 @@ public class LightItem extends BlockItem {
         BlockItemStateProperties props = BlockItemStateProperties.EMPTY.with(LightBlock.FINISH, finish);
         if (shade != Shade.NONE) props = props.with(LightBlock.SHADE, shade);
         stack.set(DataComponents.BLOCK_STATE, props);
+        return stack;
+    }
+
+    public static ItemStack coloured(BlockItem item, Shade shade) {
+        ItemStack stack = new ItemStack(item);
+        if (shade != Shade.NONE) stack.set(DataComponents.BLOCK_STATE, BlockItemStateProperties.EMPTY.with(LightBlock.SHADE, shade));
         return stack;
     }
 }

@@ -44,7 +44,8 @@ public abstract class LightBlock extends BaseEntityBlock {
 
     protected LightBlock(Properties props) {
         super(props);
-        BlockState s = stateDefinition.any().setValue(FINISH, Finish.PLAIN).setValue(LIT, false);
+        BlockState s = stateDefinition.any().setValue(LIT, false);
+        if (s.hasProperty(FINISH)) s = s.setValue(FINISH, Finish.PLAIN);
         if (s.hasProperty(SHADE)) s = s.setValue(SHADE, Shade.NONE);
         registerDefaultState(s);
     }
@@ -125,7 +126,7 @@ public abstract class LightBlock extends BaseEntityBlock {
             return InteractionResult.SUCCESS;
         }
         Finish finish = Finish.fromItem(held);
-        if (finish != null && state.getValue(FINISH) != finish) {
+        if (finish != null && state.hasProperty(FINISH) && state.getValue(FINISH) != finish) {
             if (!level.isClientSide()) {
                 setAll(level, state, pos, s -> s.setValue(FINISH, finish));
                 held.consume(1, player);
@@ -135,9 +136,9 @@ public abstract class LightBlock extends BaseEntityBlock {
             return InteractionResult.SUCCESS;
         }
         DyeColor dye = held.get(DataComponents.DYE);
-        if (dye != null && state.hasProperty(SHADE) && state.getValue(SHADE) != Shade.of(dye)) {
+        if (dye != null && state.hasProperty(SHADE) && state.getValue(SHADE) != shadeFor(dye)) {
             if (!level.isClientSide()) {
-                setAll(level, state, pos, s -> s.setValue(SHADE, Shade.of(dye)));
+                setAll(level, state, pos, s -> s.setValue(SHADE, shadeFor(dye)));
                 held.consume(1, player);
                 level.playSound(null, pos, SoundEvents.DYE_USE, SoundSource.BLOCKS, 1.0F, 1.0F);
             }
@@ -145,6 +146,8 @@ public abstract class LightBlock extends BaseEntityBlock {
         }
         return InteractionResult.TRY_WITH_EMPTY_HAND;
     }
+
+    protected Shade shadeFor(DyeColor dye) { return Shade.of(dye); }
 
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player, BlockHitResult hit) {
