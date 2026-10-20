@@ -151,27 +151,34 @@ def gen_models():
             for lit in (True, False):
                 write(f"{models}/{name}_{'on' if lit else 'off'}.json", model(light, light_textures(lit), disp, lit))
 
-# full block: iron body, a 2px frame round the top and a tinted glowing panel in it
-FLOOR_FRAME = [([0, 15, 0], [16, 16, 2], "north"), ([0, 15, 14], [16, 16, 16], "south"),
-               ([0, 15, 2], [2, 16, 14], "west"), ([14, 15, 2], [16, 16, 14], "east")]
-
+# full block with the same face on all six sides: twelve 2px edge bars make the iron frame,
+# a 1px tinted glowing panel fills the middle of each face
 def floor_light_model(lit):
-    sides = {f: {"texture": "#side", "cullface": f} for f in ("north", "south", "west", "east")}
-    els = [{"from": [0, 0, 0], "to": [16, 15, 16], "faces": dict(sides, down={"texture": "#bottom", "cullface": "down"})}]
-    for a, b, edge in FLOOR_FRAME:
-        faces = {"up": {"texture": "#top", "cullface": "up"}}
-        for f in ("north", "south", "west", "east"):
-            touches = {"north": a[2] == 0, "south": b[2] == 16, "west": a[0] == 0, "east": b[0] == 16}[f]
-            if touches:
-                faces[f] = {"texture": "#side", "cullface": f}
-        els.append({"from": a, "to": b, "faces": faces})
-    glow = {"from": [2, 15, 2], "to": [14, 16, 14], "faces": {"up": {"texture": "#glow", "tintindex": 0, "cullface": "up"}}}
-    if lit:
-        glow["light_emission"] = 15
-        glow["shade"] = False
-    els.append(glow)
-    tex = {"top": f"{NS}:block/floor_light_top", "side": f"{NS}:block/floor_light_side", "bottom": f"{NS}:block/floor_light_bottom",
-           "glow": f"{NS}:block/floor_light_glow_{'on' if lit else 'off'}", "particle": f"{NS}:block/floor_light_top"}
+    els = []
+    lo, hi = (0, 2), (14, 16)
+    for axis in range(3):
+        for u in (lo, hi):
+            for v in (lo, hi):
+                a, b = [0, 0, 0], [0, 0, 0]
+                o = [i for i in range(3) if i != axis]
+                a[axis], b[axis] = (0, 16) if axis == 0 else (2, 14)
+                a[o[0]], b[o[0]] = u
+                a[o[1]], b[o[1]] = v
+                faces = {}
+                for f, (i, end) in {"west": (0, 0), "east": (0, 16), "down": (1, 0), "up": (1, 16), "north": (2, 0), "south": (2, 16)}.items():
+                    if (a[i] if end == 0 else b[i]) == end:
+                        faces[f] = {"texture": "#frame", "cullface": f}
+                els.append({"from": a, "to": b, "faces": faces})
+    plates = {"up": ([2, 15, 2], [14, 16, 14]), "down": ([2, 0, 2], [14, 1, 14]), "north": ([2, 2, 0], [14, 14, 1]),
+              "south": ([2, 2, 15], [14, 14, 16]), "west": ([0, 2, 2], [1, 14, 14]), "east": ([15, 2, 2], [16, 14, 14])}
+    for f, (a, b) in plates.items():
+        glow = {"from": a, "to": b, "faces": {f: {"texture": "#glow", "tintindex": 0, "cullface": f}}}
+        if lit:
+            glow["light_emission"] = 15
+            glow["shade"] = False
+        els.append(glow)
+    tex = {"frame": f"{NS}:block/floor_light_frame", "glow": f"{NS}:block/floor_light_glow_{'on' if lit else 'off'}",
+           "particle": f"{NS}:block/floor_light_frame"}
     return {"parent": "minecraft:block/block", "textures": tex, "elements": els}
 
 def gen_floor_light():

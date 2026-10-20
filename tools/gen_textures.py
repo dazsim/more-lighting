@@ -146,7 +146,7 @@ def screwdriver():
     px[14, 1] = OUTLINE
     return im
 
-def floor_top():
+def floor_frame():
     # iron frame round the panel, lit from the top left like vanilla, small bolt in each corner
     im = speckle("floor_top", ["b2b2b2", "aaaaaa", "b9b9b9", "a2a2a2"], [0.55, 0.25, 0.12, 0.08])
     px = im.load()
@@ -163,26 +163,6 @@ def floor_top():
         for y in range(2, 14):
             px[x, y] = hexc("4a4a4a")
     return im
-
-def floor_side():
-    # frame lip on top, then a darker steel plate down to the floor
-    im = speckle("floor_side", ["8f8f8f", "989898", "868686", "9e9e9e"], [0.5, 0.25, 0.15, 0.1])
-    px = im.load()
-    for x in range(16):
-        px[x, 0] = hexc("d2d2d2")
-        px[x, 1] = hexc("adadad")
-        px[x, 2] = hexc("6a6a6a")
-        px[x, 15] = hexc("5e5e5e")
-    for y in range(3, 15):
-        px[0, y] = hexc("a4a4a4")
-        px[15, y] = hexc("6e6e6e")
-    for x in (3, 12):
-        px[x, 8] = hexc("5c5c5c")
-        px[x, 7] = hexc("b0b0b0")
-    return im
-
-def floor_bottom():
-    return speckle("floor_bottom", ["828282", "8a8a8a", "7a7a7a", "929292"], [0.5, 0.25, 0.15, 0.1])
 
 def floor_glow(lit):
     # frosted panel, near white so dye tints it cleanly, shadowed under the top and left lip
@@ -213,9 +193,7 @@ def main():
     diffuser(False).save(f"{OUT}/diffuser_off.png")
     shade().save(f"{OUT}/shade.png")
     cord().save(f"{OUT}/cord.png")
-    floor_top().save(f"{OUT}/floor_light_top.png")
-    floor_side().save(f"{OUT}/floor_light_side.png")
-    floor_bottom().save(f"{OUT}/floor_light_bottom.png")
+    floor_frame().save(f"{OUT}/floor_light_frame.png")
     floor_glow(True).save(f"{OUT}/floor_light_glow_on.png")
     floor_glow(False).save(f"{OUT}/floor_light_glow_off.png")
     os.makedirs(ITEMS, exist_ok=True)
