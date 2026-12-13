@@ -45,7 +45,7 @@ repositories {
 dependencies {
     jarJar(implementation("com.workshopcraft.workshopcore:workshopcore-neoforge-26.1.2") {
         version {
-            strictly("[1.0.0-rc.5,1.1)")
+            strictly("[1.0.0-rc.5,2.0)")
             prefer("1.0.0-rc.5")
         }
     })
