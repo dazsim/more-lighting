@@ -306,6 +306,23 @@ def gen_recipes():
                   "requirements": [["has_the_recipe", "has_item"]], "rewards": {"recipes": [f"{NS}:{name}"]}})
         write(f"{adv}/{group}/{name}.json", a)
 
+GUIDE_CONDITIONS = {
+    "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "simplebooks"}],
+    "fabric:load_conditions": [{"condition": "fabric:all_mods_loaded", "values": ["simplebooks"]}],
+}
+
+def gen_guide_recipe():
+    recipe = dict(GUIDE_CONDITIONS)
+    recipe.update({"type": "simplebooks:guide", "category": "misc", "book": f"{NS}:guide",
+                   "ingredients": ["minecraft:book", f"{NS}:bulb"]})
+    write(f"{DATA}/recipe/guide.json", recipe)
+    adv = dict(GUIDE_CONDITIONS)
+    adv.update({"parent": "minecraft:recipes/root",
+                "criteria": {"has_the_recipe": {"trigger": "minecraft:recipe_unlocked", "conditions": {"recipe": f"{NS}:guide"}},
+                             "has_item": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": f"{NS}:bulb"}]}}},
+                "requirements": [["has_the_recipe", "has_item"]], "rewards": {"recipes": [f"{NS}:guide"]}})
+    write(f"{DATA}/advancement/recipes/misc/guide.json", adv)
+
 def gen_tags():
     old = [{"id": "muchmorestorage:screwdriver", "required": False}, {"id": "morelighting:screwdriver", "required": False}]
     write(f"{RES}/data/c/tags/item/tools/screwdriver.json", {"values": old})
@@ -319,6 +336,10 @@ def gen_lang():
         lang[f"block.{NS}.{k}"] = v
     lang.update({
         f"item.{NS}.bulb": "Light Bulb",
+        f"book.{NS}.guide.title": "More Lighting Guide",
+        f"book.{NS}.guide.section.lights": "Lights",
+        f"book.{NS}.guide.section.using": "Using Lights",
+        f"book.{NS}.guide.section.recipes": "Recipes",
         "tooltip.morelighting.finish": "Finish: %s",
         "tooltip.morelighting.shade": "Shade: %s",
         "tooltip.morelighting.colour": "Colour: %s",
@@ -335,6 +356,7 @@ gen_blockstates()
 gen_items()
 gen_loot()
 gen_recipes()
+gen_guide_recipe()
 gen_tags()
 gen_lang()
 gen_floor_light()

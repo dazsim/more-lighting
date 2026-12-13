@@ -1,0 +1,23 @@
+{
+  "title": "book.morelighting.guide.title",
+  "default_template": "simplebooks:text",
+  "tabs": true,
+  "sections": [
+    "contents",
+    {
+      "id": "lights",
+      "title": "book.morelighting.guide.section.lights",
+      "icon": "morelighting:pendant_light"
+    },
+    {
+      "id": "using",
+      "title": "book.morelighting.guide.section.using",
+      "icon": "workshopcore:screwdriver"
+    },
+    {
+      "id": "recipes",
+      "title": "book.morelighting.guide.section.recipes",
+      "icon": "minecraft:crafting_table"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "section": "lights",
+  "sort": 3,
+  "title": "Wall Light",
+  "subtitle": "Wall and table",
+  "icon": "morelighting:wall_light",
+  "text": "Screws to the side of a block and points out from the wall. It needs a solid face to sit against. Light level 10.",
+  "right_title": "Table Lamp",
+  "right_icon": "morelighting:table_lamp",
+  "steps": [
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Stands on top of a block. Light level 10."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "The shade takes dye, the same as the pendant light."
+    }
+  ],
+  "links": [
+    {
+      "item": "minecraft:crafting_table",
+      "label": "Recipes",
+      "page": "recipes_1"
+    }
+  ]
+}

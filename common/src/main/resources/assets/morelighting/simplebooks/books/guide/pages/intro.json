@@ -1,0 +1,54 @@
+{
+  "section": "lights",
+  "sort": 0,
+  "title": "More Lighting",
+  "subtitle": "A short guide",
+  "icon": "morelighting:pendant_light",
+  "text": "Lights for houses, kitchens and workshops. There are seven fittings and the Floor Light, and every one is made from a Light Bulb.\n\nA light switches on and off with a click and can follow redstone. After you place a plain light you can give it a wood or concrete finish, and dye the shade on the ones that have one.\n\nCraft this book from a book and a Light Bulb.",
+  "right_title": "In this guide",
+  "right_icon": "morelighting:bulb",
+  "steps": [
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Lights: ceiling, pendant, downlight, under-cupboard, wall, table and floor lamps, plus the Floor Light."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Finishes and dye: planks and concrete for the body, dye for the shade."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Switching: click, redstone and the three modes."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Screwdriver: the shared screwdriver changes the mode and takes lights down."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Recipes: every recipe, with the ingredients written out."
+    }
+  ],
+  "links": [
+    {
+      "item": "morelighting:bulb",
+      "label": "Light Bulb",
+      "page": "bulb"
+    },
+    {
+      "item": "workshopcore:screwdriver",
+      "label": "Screwdriver",
+      "page": "screwdriver"
+    },
+    {
+      "item": "minecraft:crafting_table",
+      "label": "Recipes",
+      "page": "recipes_1"
+    }
+  ]
+}

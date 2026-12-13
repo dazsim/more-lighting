@@ -1,0 +1,39 @@
+{
+  "section": "using",
+  "sort": 2,
+  "title": "Switching",
+  "subtitle": "Click and redstone",
+  "icon": "minecraft:lever",
+  "text": "Click a light with an empty hand to switch it on or off. Lights start on when you place them. An unlit light gives off no light.\n\nRedstone works too. Each light has a mode that says how it treats a redstone signal. New lights start in the first mode below.\n\nA floor lamp switches both halves together.",
+  "right_title": "The three modes",
+  "right_icon": "minecraft:redstone",
+  "steps": [
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Switch and redstone: the light can be clicked on and off, and it also follows redstone. When the signal turns on or off, the light does the same."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Switch only: redstone is ignored. Only a click switches the light."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Redstone only: the light is on when it has a signal and off when it does not. Clicking it does nothing except show a message, so change the mode first if you want to use it by hand."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Change the mode with the screwdriver. It goes through the three in this order and then starts again."
+    }
+  ],
+  "links": [
+    {
+      "item": "workshopcore:screwdriver",
+      "label": "Screwdriver",
+      "page": "screwdriver"
+    }
+  ]
+}

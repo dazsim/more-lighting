@@ -1,0 +1,34 @@
+{
+  "section": "using",
+  "sort": 0,
+  "title": "Finishes",
+  "subtitle": "Wood, concrete and dye",
+  "icon": "minecraft:oak_planks",
+  "text": "Lights are crafted plain. Place one, then use planks or concrete on it to give it that finish. One item is used up each time, and nothing happens if the light already has that finish.\n\nAny planks work (oak, spruce, birch, jungle, acacia, dark oak, mangrove, cherry, pale oak, bamboo, crimson and warped) and so does concrete in any of the sixteen colours.\n\nBreaking a light drops it with its finish and shade, so it places back the same. The Floor Light has no finish.",
+  "right_title": "Shades",
+  "right_icon": "minecraft:red_dye",
+  "steps": [
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Pendant lights, table lamps and floor lamps have a shade. Use a dye on a placed light to colour it. One dye is used each time."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Only the shade takes the colour. The light itself stays white."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "The ceiling light, downlight, under-cupboard light and wall light have no shade, so dye does nothing to them. The Floor Light takes dye too, see the next page."
+    }
+  ],
+  "links": [
+    {
+      "item": "morelighting:floor_light",
+      "label": "Colouring floor lights",
+      "page": "floor_colours"
+    }
+  ]
+}

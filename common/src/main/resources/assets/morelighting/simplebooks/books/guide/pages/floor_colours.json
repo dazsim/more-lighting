@@ -1,0 +1,42 @@
+{
+  "section": "using",
+  "sort": 1,
+  "title": "Floor Light colours",
+  "subtitle": "Dye the panels",
+  "icon": "morelighting:floor_light",
+  "text": "There are two ways to colour a Floor Light.\n\nUse a dye on a placed one. It takes the colour of that dye, and white dye gives the plain panel back.\n\nOr craft eight Floor Lights around a dye to get eight of that colour. Any of the sixteen dyes works, and white gives plain panels.\n\nOnly the glowing panels take the colour. The light stays white.",
+  "right_title": "Recipes",
+  "right_icon": "minecraft:red_dye",
+  "steps": [
+    {
+      "kind": "craft_shaped",
+      "title": "Red Floor Lights",
+      "pattern": [
+        "FFF",
+        "FDF",
+        "FFF"
+      ],
+      "key": {
+        "F": "morelighting:floor_light",
+        "D": "minecraft:red_dye"
+      },
+      "output": "morelighting:floor_light",
+      "note": "8x Floor Light, 1x Red Dye. Makes 8. Any dye works the same way."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Plain Floor Lights",
+      "pattern": [
+        "FFF",
+        "FDF",
+        "FFF"
+      ],
+      "key": {
+        "F": "morelighting:floor_light",
+        "D": "minecraft:white_dye"
+      },
+      "output": "morelighting:floor_light",
+      "note": "8x Floor Light, 1x White Dye. Makes 8. Takes a coloured one back to plain."
+    }
+  ]
+}

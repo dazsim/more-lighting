@@ -1,0 +1,190 @@
+{
+  "section": "recipes",
+  "sort": 0,
+  "title": "Recipes",
+  "template": "simplebooks:steps",
+  "subtitle": "Every light and the screwdriver",
+  "icon": "minecraft:crafting_table",
+  "steps": [
+    {
+      "kind": "craft_shaped",
+      "title": "Light Bulb",
+      "pattern": [
+        "P",
+        "G",
+        "N"
+      ],
+      "key": {
+        "P": "minecraft:glass_pane",
+        "G": "minecraft:glowstone_dust",
+        "N": "minecraft:iron_nugget"
+      },
+      "output": "morelighting:bulb",
+      "note": "1x Glass Pane, 1x Glowstone Dust, 1x Iron Nugget. Makes 2."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Ceiling Light",
+      "pattern": [
+        "NNN",
+        "PBP"
+      ],
+      "key": {
+        "N": "minecraft:iron_nugget",
+        "P": "minecraft:glass_pane",
+        "B": "morelighting:bulb"
+      },
+      "output": "morelighting:ceiling_light",
+      "note": "3x Iron Nugget, 2x Glass Pane, 1x Light Bulb."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Pendant Light",
+      "pattern": [
+        "S",
+        "B",
+        "W"
+      ],
+      "key": {
+        "S": "minecraft:string",
+        "B": "morelighting:bulb",
+        "W": "#minecraft:wool"
+      },
+      "output": "morelighting:pendant_light",
+      "note": "1x String, 1x Light Bulb, 1x Wool."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Recessed Downlight",
+      "pattern": [
+        " N ",
+        "NBN",
+        " N "
+      ],
+      "key": {
+        "N": "minecraft:iron_nugget",
+        "B": "morelighting:bulb"
+      },
+      "output": "morelighting:downlight",
+      "note": "4x Iron Nugget, 1x Light Bulb. Makes 2."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Under-Cupboard Light",
+      "pattern": [
+        "NNN",
+        "RBR"
+      ],
+      "key": {
+        "N": "minecraft:iron_nugget",
+        "R": "minecraft:redstone",
+        "B": "morelighting:bulb"
+      },
+      "output": "morelighting:strip_light",
+      "note": "3x Iron Nugget, 2x Redstone, 1x Light Bulb. Makes 4."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Wall Light",
+      "pattern": [
+        "N ",
+        "NB",
+        "N "
+      ],
+      "key": {
+        "N": "minecraft:iron_nugget",
+        "B": "morelighting:bulb"
+      },
+      "output": "morelighting:wall_light",
+      "note": "3x Iron Nugget, 1x Light Bulb."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Table Lamp",
+      "pattern": [
+        " W ",
+        " B ",
+        "NSN"
+      ],
+      "key": {
+        "W": "#minecraft:wool",
+        "B": "morelighting:bulb",
+        "S": "minecraft:stick",
+        "N": "minecraft:iron_nugget"
+      },
+      "output": "morelighting:table_lamp",
+      "note": "1x Wool, 1x Light Bulb, 2x Iron Nugget, 1x Stick."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Floor Lamp",
+      "pattern": [
+        "WBW",
+        " S ",
+        "NSN"
+      ],
+      "key": {
+        "W": "#minecraft:wool",
+        "B": "morelighting:bulb",
+        "S": "minecraft:stick",
+        "N": "minecraft:iron_nugget"
+      },
+      "output": "morelighting:floor_lamp",
+      "note": "2x Wool, 1x Light Bulb, 2x Stick, 2x Iron Nugget."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Floor Light",
+      "pattern": [
+        "NNN",
+        "NBN",
+        "NNN"
+      ],
+      "key": {
+        "N": "minecraft:iron_nugget",
+        "B": "morelighting:bulb"
+      },
+      "output": "morelighting:floor_light",
+      "note": "8x Iron Nugget, 1x Light Bulb. Makes 4."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Coloured Floor Lights",
+      "pattern": [
+        "FFF",
+        "FDF",
+        "FFF"
+      ],
+      "key": {
+        "F": "morelighting:floor_light",
+        "D": "#c:dyes"
+      },
+      "output": "morelighting:floor_light",
+      "note": "8x Floor Light, 1x Dye. Makes 8. The dye sets the colour, white gives plain panels."
+    },
+    {
+      "kind": "craft_shaped",
+      "title": "Screwdriver",
+      "pattern": [
+        "I",
+        "S"
+      ],
+      "key": {
+        "I": "#c:ingots/iron",
+        "S": "minecraft:stick"
+      },
+      "output": "workshopcore:screwdriver",
+      "note": "1x Iron Ingot, 1x Stick."
+    },
+    {
+      "kind": "craft_shapeless",
+      "title": "This book",
+      "inputs": [
+        "minecraft:book",
+        "morelighting:bulb"
+      ],
+      "output": "simplebooks:guide",
+      "note": "1x Book, 1x Light Bulb."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "section": "lights",
+  "sort": 1,
+  "title": "Ceiling Light",
+  "subtitle": "Under a block",
+  "icon": "morelighting:ceiling_light",
+  "text": "A flat panel that sticks to the underside of a block above it. Light level 14, the brightest of the seven fittings.\n\nIt needs a block with a solid underside to hold it.",
+  "right_title": "Pendant Light",
+  "right_icon": "morelighting:pendant_light",
+  "steps": [
+    {
+      "kind": "text",
+      "number": false,
+      "text": "Hangs from the underside of a block on a cord, with a shade at the bottom. Light level 13."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "The shade takes dye. Use a dye on a placed pendant to colour it. Only the shade changes, the light stays white."
+    }
+  ],
+  "links": [
+    {
+      "item": "morelighting:bulb",
+      "label": "Light Bulb",
+      "page": "bulb"
+    },
+    {
+      "item": "minecraft:crafting_table",
+      "label": "Recipes",
+      "page": "recipes_1"
+    }
+  ]
+}

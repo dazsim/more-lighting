@@ -27,7 +27,8 @@
         "java": ">=${java_version}"
     },
     "suggests": {
-        "muchmorestorage": "*"
+        "muchmorestorage": "*",
+        "simplebooks": "*"
     }
 }
   

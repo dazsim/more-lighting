@@ -1,0 +1,29 @@
+{
+  "section": "lights",
+  "sort": 2,
+  "title": "Recessed Downlight",
+  "subtitle": "Flush with the ceiling",
+  "icon": "morelighting:downlight",
+  "text": "A small flat disc fitted flush under a block. Light level 11.\n\nThe recipe makes two.",
+  "right_title": "Under-Cupboard Light",
+  "right_icon": "morelighting:strip_light",
+  "steps": [
+    {
+      "kind": "text",
+      "number": false,
+      "text": "A thin bar that goes under any solid block, along its front edge. It faces you when you place it. Light level 8, the dimmest of the lights."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "The recipe makes four."
+    }
+  ],
+  "links": [
+    {
+      "item": "minecraft:crafting_table",
+      "label": "Recipes",
+      "page": "recipes_1"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "section": "lights",
+  "sort": 5,
+  "title": "Light Bulb",
+  "subtitle": "What every light needs",
+  "icon": "morelighting:bulb",
+  "text": "The Light Bulb is the part inside every light. One craft makes two.\n\nEach light recipe uses one bulb.",
+  "right_title": "Recipe",
+  "right_icon": "morelighting:bulb",
+  "steps": [
+    {
+      "kind": "craft_shaped",
+      "title": "Light Bulb",
+      "pattern": [
+        "P",
+        "G",
+        "N"
+      ],
+      "key": {
+        "P": "minecraft:glass_pane",
+        "G": "minecraft:glowstone_dust",
+        "N": "minecraft:iron_nugget"
+      },
+      "output": "morelighting:bulb",
+      "note": "1x Glass Pane, 1x Glowstone Dust, 1x Iron Nugget. Makes 2."
+    }
+  ],
+  "links": [
+    {
+      "item": "minecraft:crafting_table",
+      "label": "All recipes",
+      "page": "recipes_1"
+    }
+  ]
+}

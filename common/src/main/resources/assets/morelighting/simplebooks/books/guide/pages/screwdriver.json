@@ -1,0 +1,33 @@
+{
+  "section": "using",
+  "sort": 3,
+  "title": "Screwdriver",
+  "subtitle": "One tool for all the Workshop mods",
+  "icon": "workshopcore:screwdriver",
+  "text": "More Lighting uses the shared screwdriver from Workshop Core, which comes inside the mod. You only need one screwdriver for every mod that uses it. Screwdrivers from older versions of More Lighting turn into it.\n\nUse it on a light to go to the next mode. The new mode shows above the hotbar.\n\nSneak and use it to take the light down. It drops with its finish and shade.\n\nIt works from either hand.",
+  "right_title": "Recipe",
+  "right_icon": "workshopcore:screwdriver",
+  "steps": [
+    {
+      "kind": "craft_shaped",
+      "title": "Screwdriver",
+      "pattern": [
+        "I",
+        "S"
+      ],
+      "key": {
+        "I": "#c:ingots/iron",
+        "S": "minecraft:stick"
+      },
+      "output": "workshopcore:screwdriver",
+      "note": "1x Iron Ingot, 1x Stick."
+    }
+  ],
+  "links": [
+    {
+      "item": "minecraft:lever",
+      "label": "Switching",
+      "page": "switching"
+    }
+  ]
+}

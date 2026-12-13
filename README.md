@@ -40,6 +40,10 @@ Breaking a light drops it with its finish and shade, so it places back the same.
 - Use a screwdriver on a light to cycle the mode: switch and redstone, switch only, redstone only.
 - Sneak and use a screwdriver to take a light down.
 
+## Guide book
+
+With Simple Books installed there is a More Lighting guide. Craft it from a book and a Light Bulb. It covers each light, finishes and dye, the switching modes, the screwdriver and every recipe. Simple Books is optional, nothing changes without it. The pages are made by `python3 tools/gen_book.py`.
+
 ## Screwdriver
 
 The screwdriver is the shared Workshop Core one (iron ingot over a stick), the same item Much More Storage and Simple Machines use. Workshop Core is bundled inside More Lighting, so there is nothing extra to install. Screwdrivers from older versions of More Lighting turn into it.

@@ -1,0 +1,34 @@
+{
+  "section": "lights",
+  "sort": 4,
+  "title": "Floor Lamp",
+  "subtitle": "Two blocks tall",
+  "icon": "morelighting:floor_lamp",
+  "text": "Stands on the floor and is two blocks tall, so it needs free space above it. Light level 12.\n\nThe shade takes dye. Breaking either half drops one lamp with its finish and shade.",
+  "right_title": "Floor Light",
+  "right_icon": "morelighting:floor_light",
+  "steps": [
+    {
+      "kind": "text",
+      "number": false,
+      "text": "A full block with an iron frame and a glowing panel on every side, so it works as a floor, a wall or a ceiling. Light level 15, the brightest light in the mod."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "You can walk on it and put blocks, torches, rails and chests on top. Mine it with a pickaxe."
+    },
+    {
+      "kind": "text",
+      "number": false,
+      "text": "It has no finish. It switches with an empty hand only, so anything else you hold is placed or used as normal."
+    }
+  ],
+  "links": [
+    {
+      "item": "morelighting:floor_light",
+      "label": "Colouring floor lights",
+      "page": "floor_colours"
+    }
+  ]
+}
