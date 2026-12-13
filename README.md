@@ -48,6 +48,6 @@ With Simple Books installed there is a More Lighting guide. Craft it from a book
 
 The screwdriver is the shared Workshop Core one (iron ingot over a stick), the same item Much More Storage and Simple Machines use. Workshop Core is bundled inside More Lighting, so there is nothing extra to install. Screwdrivers from older versions of More Lighting turn into it.
 
-Minecraft 26.1 to 26.1.2, NeoForge and Fabric. Workshop Core 1.0.x is bundled. Much More Storage is optional.
+Minecraft 1.20.1 (Fabric and Forge), 1.21.1, 26.1.2, 26.2, 26.3 and 26.4 (Fabric and NeoForge). Workshop Core 1.0.x is bundled. Much More Storage and Simple Books are optional.
 
-Build with `./gradlew build`. Textures are drawn by `python3 tools/gen_textures.py` and the json files are made by `python3 tools/gen_resources.py`.
+One Stonecutter project builds every version, the same setup as Simple Barrels. Build one target at a time, for example `./gradlew :26.1.2-neoforge:build`. The targets are `1.20.1-fabric`, `1.20.1-forge`, `1.21.1-fabric`, `1.21.1-neoforge`, `26.1.2-fabric`, `26.1.2-neoforge`, `26.2-fabric`, `26.2-neoforge`, `26.3-fabric`, `26.3-neoforge`, `26.4-fabric` and `26.4-neoforge`. Textures are drawn by `python3 tools/gen_textures.py` and the json files are made by `python3 tools/gen_resources.py`, then `python3 tools/gen_eras.py` makes the 1.21.1 and 1.20.1 data and item models from them.
