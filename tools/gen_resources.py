@@ -244,9 +244,7 @@ def gen_items():
                      "fallback": light}
         write(f"{out}/{name}.json", {"model": {"type": "minecraft:composite", "models": [housing, light]}})
     write(f"{out}/bulb.json", {"model": {"type": "minecraft:model", "model": f"{NS}:item/bulb"}})
-    write(f"{out}/screwdriver.json", {"model": {"type": "minecraft:model", "model": f"{NS}:item/screwdriver"}})
     write(f"{ASSETS}/models/item/bulb.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"{NS}:item/bulb"}})
-    write(f"{ASSETS}/models/item/screwdriver.json", {"parent": "minecraft:item/handheld", "textures": {"layer0": f"{NS}:item/screwdriver"}})
 
 def gen_loot():
     out = f"{DATA}/loot_table/blocks"
@@ -267,12 +265,6 @@ def gen_loot():
               "entries": [{"type": "minecraft:item", "name": block, "functions": funcs}], "conditions": conds}],
               "random_sequence": f"{NS}:blocks/{name}"})
 
-# the screwdriver recipe only exists when More Storage is not installed
-SCREWDRIVER_CONDITIONS = {
-    "neoforge:conditions": [{"type": "neoforge:not", "value": {"type": "neoforge:mod_loaded", "modid": "muchmorestorage"}}],
-    "fabric:load_conditions": [{"condition": "fabric:not", "value": {"condition": "fabric:all_mods_loaded", "values": ["muchmorestorage"]}}],
-}
-
 RECIPES = {
     "bulb": (["P", "G", "N"], {"P": "minecraft:glass_pane", "G": "minecraft:glowstone_dust", "N": "minecraft:iron_nugget"}, 2, "minecraft:glowstone_dust"),
     "ceiling_light": (["NNN", "PBP"], {"N": "minecraft:iron_nugget", "P": "minecraft:glass_pane", "B": "morelighting:bulb"}, 1, None),
@@ -282,7 +274,6 @@ RECIPES = {
     "wall_light": (["N ", "NB", "N "], {"N": "minecraft:iron_nugget", "B": "morelighting:bulb"}, 1, None),
     "table_lamp": ([" W ", " B ", "NSN"], {"W": "#minecraft:wool", "B": "morelighting:bulb", "S": "minecraft:stick", "N": "minecraft:iron_nugget"}, 1, None),
     "floor_lamp": (["WBW", " S ", "NSN"], {"W": "#minecraft:wool", "B": "morelighting:bulb", "S": "minecraft:stick", "N": "minecraft:iron_nugget"}, 1, None),
-    "screwdriver": (["I", "S"], {"I": "#c:ingots/iron", "S": "minecraft:stick"}, 1, None),
     "floor_light": (["NNN", "NBN", "NNN"], {"N": "minecraft:iron_nugget", "B": "morelighting:bulb"}, 4, None),
 }
 # eight floor lights of any colour round a dye, white dye gives the plain panel back
@@ -297,10 +288,9 @@ def gen_recipes():
     shutil.rmtree(adv, ignore_errors=True)
     for name, (pattern, key, count, unlock, *dyed) in RECIPES.items():
         result_id, shade = dyed if dyed else (name, None)
-        category = "equipment" if name == "screwdriver" else "misc" if name == "bulb" else "building"
-        group = "tools" if name == "screwdriver" else "misc" if name == "bulb" else "building_blocks"
-        extra = SCREWDRIVER_CONDITIONS if name == "screwdriver" else {}
-        recipe = dict(extra)
+        category = "misc" if name == "bulb" else "building"
+        group = "misc" if name == "bulb" else "building_blocks"
+        recipe = {}
         recipe.update({"type": "minecraft:crafting_shaped", "category": category, "pattern": pattern, "key": key,
                        "result": {"id": f"{NS}:{result_id}", "count": count}})
         if dyed:
@@ -309,7 +299,7 @@ def gen_recipes():
             recipe["result"]["components"] = {"minecraft:block_state": {"shade": shade}}
         write(f"{out}/{name}.json", recipe)
         item = unlock or f"{NS}:bulb"
-        a = dict(extra)
+        a = {}
         a.update({"parent": "minecraft:recipes/root",
                   "criteria": {"has_the_recipe": {"trigger": "minecraft:recipe_unlocked", "conditions": {"recipe": f"{NS}:{name}"}},
                                "has_item": {"trigger": "minecraft:inventory_changed", "conditions": {"items": [{"items": item}]}}},
@@ -317,8 +307,9 @@ def gen_recipes():
         write(f"{adv}/{group}/{name}.json", a)
 
 def gen_tags():
-    write(f"{RES}/data/c/tags/item/tools/screwdriver.json", {"values": [
-        {"id": "muchmorestorage:screwdriver", "required": False}, {"id": "morelighting:screwdriver", "required": False}]})
+    old = [{"id": "muchmorestorage:screwdriver", "required": False}, {"id": "morelighting:screwdriver", "required": False}]
+    write(f"{RES}/data/c/tags/item/tools/screwdriver.json", {"values": old})
+    write(f"{RES}/data/workshopcore/tags/item/screwdrivers.json", {"values": [{"id": "morelighting:screwdriver", "required": False}]})
 
 def gen_lang():
     names = {"ceiling_light": "Ceiling Light", "pendant_light": "Pendant Light", "downlight": "Recessed Downlight",
@@ -328,7 +319,6 @@ def gen_lang():
         lang[f"block.{NS}.{k}"] = v
     lang.update({
         f"item.{NS}.bulb": "Light Bulb",
-        f"item.{NS}.screwdriver": "Screwdriver",
         "tooltip.morelighting.finish": "Finish: %s",
         "tooltip.morelighting.shade": "Shade: %s",
         "tooltip.morelighting.colour": "Colour: %s",

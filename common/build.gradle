@@ -11,6 +11,16 @@ neoForge {
     }
 }
 
+repositories {
+    maven {
+        url = rootProject.file('../workshopcore-maven')
+    }
+}
+
+dependencies {
+    compileOnly 'com.workshopcraft.workshopcore:workshopcore-neoforge-26.1.2:1.0.0-rc.5'
+}
+
 configurations {
     commonJava {
         canBeResolved = false

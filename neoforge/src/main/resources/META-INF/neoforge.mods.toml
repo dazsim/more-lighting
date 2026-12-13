@@ -21,6 +21,12 @@ versionRange = "${minecraft_version_range}"
 ordering = "NONE"
 side = "BOTH"
 [[dependencies.${mod_id}]]
+modId = "workshopcore"
+type = "required"
+versionRange = "[1.0.0-rc.5,1.1)"
+ordering = "AFTER"
+side = "BOTH"
+[[dependencies.${mod_id}]]
 modId = "muchmorestorage"
 type = "optional"
 versionRange = "*"

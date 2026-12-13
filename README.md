@@ -42,8 +42,8 @@ Breaking a light drops it with its finish and shade, so it places back the same.
 
 ## Screwdriver
 
-If Much More Storage is installed its screwdriver works on the lights and there is no second one. Without Much More Storage, More Lighting adds the same screwdriver (iron ingot over a stick). Any item in the `c:tools/screwdriver` tag works.
+The screwdriver is the shared Workshop Core one (iron ingot over a stick), the same item Much More Storage and Simple Machines use. Workshop Core is bundled inside More Lighting, so there is nothing extra to install. Screwdrivers from older versions of More Lighting turn into it.
 
-Minecraft 26.1 to 26.1.2, NeoForge and Fabric. Much More Storage is optional.
+Minecraft 26.1 to 26.1.2, NeoForge and Fabric. Workshop Core 1.0.x is bundled. Much More Storage is optional.
 
 Build with `./gradlew build`. Textures are drawn by `python3 tools/gen_textures.py` and the json files are made by `python3 tools/gen_resources.py`.

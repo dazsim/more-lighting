@@ -1,6 +1,8 @@
 package com.workshopcraft.morelighting.block;
 
-import com.workshopcraft.morelighting.registry.ModContent;
+import com.workshopcraft.workshopcore.screwdriver.ScrewdriverContext;
+import com.workshopcraft.workshopcore.screwdriver.ScrewdriverResult;
+import com.workshopcraft.workshopcore.screwdriver.ScrewdriverTarget;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponents;
@@ -37,7 +39,7 @@ import org.jspecify.annotations.Nullable;
 import java.util.List;
 import java.util.function.UnaryOperator;
 
-public abstract class LightBlock extends BaseEntityBlock {
+public abstract class LightBlock extends BaseEntityBlock implements ScrewdriverTarget {
     public static final EnumProperty<Finish> FINISH = EnumProperty.create("finish", Finish.class);
     public static final EnumProperty<Shade> SHADE = EnumProperty.create("shade", Shade.class);
     public static final BooleanProperty LIT = BlockStateProperties.LIT;
@@ -121,10 +123,6 @@ public abstract class LightBlock extends BaseEntityBlock {
     @Override
     protected InteractionResult useItemOn(ItemStack held, BlockState state, Level level, BlockPos pos, Player player,
                                           InteractionHand hand, BlockHitResult hit) {
-        if (held.is(ModContent.SCREWDRIVERS)) {
-            if (!level.isClientSide()) screwdriver(level, state, pos, player);
-            return InteractionResult.SUCCESS;
-        }
         Finish finish = Finish.fromItem(held);
         if (finish != null && state.hasProperty(FINISH) && state.getValue(FINISH) != finish) {
             if (!level.isClientSide()) {
@@ -163,13 +161,15 @@ public abstract class LightBlock extends BaseEntityBlock {
         return InteractionResult.SUCCESS;
     }
 
-    // sneaking with an item skips useItemOn, so both loaders call this from their use block event
-    public static boolean unscrew(Level level, BlockPos pos, Player player, ItemStack held) {
-        if (!player.isSecondaryUseActive() || !held.is(ModContent.SCREWDRIVERS) || !player.mayBuild()) return false;
-        BlockState state = level.getBlockState(pos);
-        if (!(state.getBlock() instanceof LightBlock light)) return false;
-        if (!level.isClientSide()) light.takeDown(level, state, pos, player);
-        return true;
+    @Override
+    public ScrewdriverResult useScrewdriver(ScrewdriverContext ctx) {
+        if (ctx.isClientSide()) return ScrewdriverResult.SUCCESS;
+        if (ctx.sneaking()) {
+            takeDown(ctx.level(), ctx.state(), ctx.pos(), ctx.player());
+        } else {
+            cycleMode(ctx);
+        }
+        return ScrewdriverResult.SUCCESS;
     }
 
     private void takeDown(Level level, BlockState state, BlockPos pos, Player player) {
@@ -177,11 +177,10 @@ public abstract class LightBlock extends BaseEntityBlock {
         level.destroyBlock(root(state, pos), !player.preventsBlockDrops(), player);
     }
 
-    private void screwdriver(Level level, BlockState state, BlockPos pos, Player player) {
-        if (player.isSecondaryUseActive()) {
-            takeDown(level, state, pos, player);
-            return;
-        }
+    private void cycleMode(ScrewdriverContext ctx) {
+        Level level = ctx.level();
+        BlockState state = ctx.state();
+        BlockPos pos = ctx.pos();
         LightBlockEntity be = entity(level, state, pos);
         if (be == null) return;
         be.mode = be.mode.next();
@@ -191,8 +190,8 @@ public abstract class LightBlock extends BaseEntityBlock {
             boolean lit = be.powered;
             setAll(level, state, pos, s -> s.setValue(LIT, lit));
         }
-        player.sendOverlayMessage(Component.translatable("message.morelighting.mode." + be.mode.id));
-        level.playSound(null, pos, SoundEvents.TRIPWIRE_CLICK_ON, SoundSource.BLOCKS, 0.6F, 1.6F);
+        ctx.overlay(Component.translatable("message.morelighting.mode." + be.mode.id));
+        ctx.click();
     }
 
     protected static boolean hangsFrom(LevelReader level, BlockPos pos) {

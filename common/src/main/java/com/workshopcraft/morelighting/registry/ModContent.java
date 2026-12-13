@@ -14,13 +14,13 @@ import com.workshopcraft.morelighting.block.StripLightBlock;
 import com.workshopcraft.morelighting.block.TableLampBlock;
 import com.workshopcraft.morelighting.block.WallLightBlock;
 import com.workshopcraft.morelighting.item.LightItem;
+import com.workshopcraft.workshopcore.screwdriver.Screwdrivers;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -30,7 +30,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
-import org.jspecify.annotations.Nullable;
 
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -40,9 +39,6 @@ import java.util.function.BiConsumer;
 import java.util.function.Function;
 
 public final class ModContent {
-    // More Storage's screwdriver goes in here too, so whichever one exists works on the lights
-    public static final TagKey<Item> SCREWDRIVERS = TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("c", "tools/screwdriver"));
-
     private record Type(String name, Function<BlockBehaviour.Properties, LightBlock> make, int light, boolean shaded) {}
 
     private static final List<Type> TYPES = List.of(
@@ -58,7 +54,6 @@ public final class ModContent {
     public static final Map<String, LightBlock> BLOCKS = new LinkedHashMap<>();
     public static final Map<String, LightItem> ITEMS = new LinkedHashMap<>();
     public static Item BULB;
-    public static @Nullable Item SCREWDRIVER;
     public static BlockEntityType<LightBlockEntity> LIGHT_BE;
     public static CreativeModeTab TAB;
 
@@ -90,7 +85,7 @@ public final class ModContent {
         return new Item.Properties().setId(ResourceKey.create(Registries.ITEM, MoreLighting.id(name)));
     }
 
-    public static void registerItems(BiConsumer<Identifier, Item> r, boolean ownScrewdriver) {
+    public static void registerItems(BiConsumer<Identifier, Item> r) {
         for (Type t : TYPES) {
             LightItem item = new LightItem(BLOCKS.get(t.name), t.shaded, item(t.name).useBlockDescriptionPrefix());
             ITEMS.put(t.name, item);
@@ -98,10 +93,7 @@ public final class ModContent {
         }
         BULB = new Item(item("bulb"));
         r.accept(MoreLighting.id("bulb"), BULB);
-        if (ownScrewdriver) {
-            SCREWDRIVER = new Item(item("screwdriver").stacksTo(1));
-            r.accept(MoreLighting.id("screwdriver"), SCREWDRIVER);
-        }
+        Screwdrivers.alias(MoreLighting.id("screwdriver"));
     }
 
     public static void registerBlockEntities(BiConsumer<Identifier, BlockEntityType<?>> r) {
@@ -125,7 +117,7 @@ public final class ModContent {
                 .icon(() -> LightItem.finished(ITEMS.get("pendant_light"), Finish.OAK, Shade.GREEN))
                 .displayItems((params, out) -> {
                     out.accept(BULB);
-                    if (SCREWDRIVER != null) out.accept(SCREWDRIVER);
+                    out.accept(Screwdrivers.item());
                     ITEMS.values().forEach(out::accept);
                     for (Object[] e : EXAMPLES) out.accept(LightItem.finished(ITEMS.get((String) e[0]), (Finish) e[1], (Shade) e[2]));
                     for (Shade c : FLOOR_COLOURS) out.accept(LightItem.coloured(ITEMS.get("floor_light"), c));
@@ -142,9 +134,9 @@ public final class ModContent {
         return (id, value) -> Registry.register(registry, id, value);
     }
 
-    public static void registerAllDirect(boolean ownScrewdriver) {
+    public static void registerAllDirect() {
         registerBlocks(direct(BuiltInRegistries.BLOCK));
-        registerItems(direct(BuiltInRegistries.ITEM), ownScrewdriver);
+        registerItems(direct(BuiltInRegistries.ITEM));
         registerBlockEntities(direct(BuiltInRegistries.BLOCK_ENTITY_TYPE));
         registerCreativeTabs(direct(BuiltInRegistries.CREATIVE_MODE_TAB));
     }
