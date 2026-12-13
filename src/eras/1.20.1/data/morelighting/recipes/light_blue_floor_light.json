@@ -1,0 +1,27 @@
+{
+  "type": "morelighting:shaped_nbt",
+  "category": "building",
+  "pattern": [
+    "FFF",
+    "FDF",
+    "FFF"
+  ],
+  "key": {
+    "F": {
+      "item": "morelighting:floor_light"
+    },
+    "D": {
+      "item": "minecraft:light_blue_dye"
+    }
+  },
+  "result": {
+    "item": "morelighting:floor_light",
+    "count": 8,
+    "nbt": {
+      "BlockStateTag": {
+        "shade": "light_blue"
+      }
+    }
+  },
+  "group": "morelighting:dyed_floor_light"
+}

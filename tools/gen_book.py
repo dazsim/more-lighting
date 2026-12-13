@@ -3,9 +3,9 @@ import os
 
 NS = "morelighting"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RES = f"{ROOT}/common/src/main/resources"
+RES = f"{ROOT}/src/main/resources"
 PAGES = f"{RES}/assets/{NS}/simplebooks/books/guide/pages"
-RECIPES = f"{RES}/data/{NS}/recipe"
+RECIPES = f"{ROOT}/src/eras/26.1/data/{NS}/recipe"
 
 NAMES = {
     "minecraft:glass_pane": "Glass Pane", "minecraft:glowstone_dust": "Glowstone Dust", "minecraft:iron_nugget": "Iron Nugget",

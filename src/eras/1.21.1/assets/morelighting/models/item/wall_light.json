@@ -1,0 +1,365 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "p0_finish": "morelighting:block/fitting",
+    "p0_particle": "morelighting:block/fitting",
+    "p1_light": "morelighting:block/diffuser_on",
+    "p1_shade": "morelighting:block/shade",
+    "p1_cord": "morelighting:block/cord",
+    "p1_particle": "morelighting:block/fitting",
+    "particle": "morelighting:block/fitting"
+  },
+  "elements": [
+    {
+      "from": [
+        5.5,
+        4,
+        15
+      ],
+      "to": [
+        10.5,
+        12,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p0_finish"
+        },
+        "up": {
+          "texture": "#p0_finish"
+        },
+        "north": {
+          "texture": "#p0_finish"
+        },
+        "south": {
+          "texture": "#p0_finish",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#p0_finish"
+        },
+        "east": {
+          "texture": "#p0_finish"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        7,
+        11.5
+      ],
+      "to": [
+        9,
+        9,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p0_finish"
+        },
+        "up": {
+          "texture": "#p0_finish"
+        },
+        "north": {
+          "texture": "#p0_finish"
+        },
+        "south": {
+          "texture": "#p0_finish"
+        },
+        "west": {
+          "texture": "#p0_finish"
+        },
+        "east": {
+          "texture": "#p0_finish"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        4,
+        6
+      ],
+      "to": [
+        11,
+        5,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p0_finish"
+        },
+        "up": {
+          "texture": "#p0_finish"
+        },
+        "north": {
+          "texture": "#p0_finish"
+        },
+        "south": {
+          "texture": "#p0_finish"
+        },
+        "west": {
+          "texture": "#p0_finish"
+        },
+        "east": {
+          "texture": "#p0_finish"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        11,
+        6
+      ],
+      "to": [
+        11,
+        12,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p0_finish"
+        },
+        "up": {
+          "texture": "#p0_finish"
+        },
+        "north": {
+          "texture": "#p0_finish"
+        },
+        "south": {
+          "texture": "#p0_finish"
+        },
+        "west": {
+          "texture": "#p0_finish"
+        },
+        "east": {
+          "texture": "#p0_finish"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        5,
+        6.5
+      ],
+      "to": [
+        10.5,
+        11,
+        11.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p1_light"
+        },
+        "up": {
+          "texture": "#p1_light"
+        },
+        "north": {
+          "texture": "#p1_light"
+        },
+        "south": {
+          "texture": "#p1_light"
+        },
+        "west": {
+          "texture": "#p1_light"
+        },
+        "east": {
+          "texture": "#p1_light"
+        }
+      },
+      "shade": false
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.625,
+        0.625,
+        0.625
+      ]
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "morelighting:finish": 0.015625
+      },
+      "model": "morelighting:item/wall_light_oak"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.03125
+      },
+      "model": "morelighting:item/wall_light_spruce"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.046875
+      },
+      "model": "morelighting:item/wall_light_birch"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.0625
+      },
+      "model": "morelighting:item/wall_light_jungle"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.078125
+      },
+      "model": "morelighting:item/wall_light_acacia"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.09375
+      },
+      "model": "morelighting:item/wall_light_dark_oak"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.109375
+      },
+      "model": "morelighting:item/wall_light_mangrove"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.125
+      },
+      "model": "morelighting:item/wall_light_cherry"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.140625
+      },
+      "model": "morelighting:item/wall_light_pale_oak"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.15625
+      },
+      "model": "morelighting:item/wall_light_bamboo"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.171875
+      },
+      "model": "morelighting:item/wall_light_crimson"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.1875
+      },
+      "model": "morelighting:item/wall_light_warped"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.203125
+      },
+      "model": "morelighting:item/wall_light_white_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.21875
+      },
+      "model": "morelighting:item/wall_light_orange_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.234375
+      },
+      "model": "morelighting:item/wall_light_magenta_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.25
+      },
+      "model": "morelighting:item/wall_light_light_blue_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.265625
+      },
+      "model": "morelighting:item/wall_light_yellow_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.28125
+      },
+      "model": "morelighting:item/wall_light_lime_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.296875
+      },
+      "model": "morelighting:item/wall_light_pink_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.3125
+      },
+      "model": "morelighting:item/wall_light_gray_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.328125
+      },
+      "model": "morelighting:item/wall_light_light_gray_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.34375
+      },
+      "model": "morelighting:item/wall_light_cyan_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.359375
+      },
+      "model": "morelighting:item/wall_light_purple_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.375
+      },
+      "model": "morelighting:item/wall_light_blue_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.390625
+      },
+      "model": "morelighting:item/wall_light_brown_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.40625
+      },
+      "model": "morelighting:item/wall_light_green_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.421875
+      },
+      "model": "morelighting:item/wall_light_red_concrete"
+    },
+    {
+      "predicate": {
+        "morelighting:finish": 0.4375
+      },
+      "model": "morelighting:item/wall_light_black_concrete"
+    }
+  ]
+}

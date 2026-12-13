@@ -1,0 +1,99 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "p0_finish": "minecraft:block/blue_concrete",
+    "p0_particle": "minecraft:block/blue_concrete",
+    "p1_light": "morelighting:block/diffuser_on",
+    "p1_shade": "morelighting:block/shade",
+    "p1_cord": "morelighting:block/cord",
+    "p1_particle": "morelighting:block/fitting",
+    "particle": "minecraft:block/blue_concrete"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        15.5,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p0_finish"
+        },
+        "up": {
+          "texture": "#p0_finish",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#p0_finish"
+        },
+        "south": {
+          "texture": "#p0_finish"
+        },
+        "west": {
+          "texture": "#p0_finish"
+        },
+        "east": {
+          "texture": "#p0_finish"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        15,
+        5
+      ],
+      "to": [
+        11,
+        15.5,
+        11
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p1_light"
+        },
+        "up": {
+          "texture": "#p1_light"
+        },
+        "north": {
+          "texture": "#p1_light"
+        },
+        "south": {
+          "texture": "#p1_light"
+        },
+        "west": {
+          "texture": "#p1_light"
+        },
+        "east": {
+          "texture": "#p1_light"
+        }
+      },
+      "shade": false
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        -30,
+        225,
+        0
+      ],
+      "translation": [
+        0,
+        -3.5,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  }
+}

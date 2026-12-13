@@ -2,9 +2,11 @@
 # writes models, blockstates, item models, loot tables, recipes and lang, run from repo root
 import json, os, shutil
 
-RES = "common/src/main/resources"
+RES = "src/main/resources"
+ERA = "src/eras/26.1"
 ASSETS = f"{RES}/assets/morelighting"
-DATA = f"{RES}/data/morelighting"
+ERA_ASSETS = f"{ERA}/assets/morelighting"
+DATA = f"{ERA}/data/morelighting"
 NS = "morelighting"
 
 # keep in sync with Finish.java, same ids as More Storage
@@ -187,7 +189,7 @@ def gen_floor_light():
     write(f"{ASSETS}/blockstates/floor_light.json", {"variants": {
         "lit=true": {"model": f"{NS}:block/floor_light_on"}, "lit=false": {"model": f"{NS}:block/floor_light_off"}}})
     on = {"type": "minecraft:model", "model": f"{NS}:block/floor_light_on"}
-    write(f"{ASSETS}/items/floor_light.json", {"model": {"type": "minecraft:select", "property": "minecraft:block_state",
+    write(f"{ERA_ASSETS}/items/floor_light.json", {"model": {"type": "minecraft:select", "property": "minecraft:block_state",
           "block_state_property": "shade",
           "cases": [{"when": c, "model": dict(on, tints=[{"type": "minecraft:constant", "value": DYE_RGB[c]}])} for c in COLOURS if c != "white"],
           "fallback": on}})
@@ -197,7 +199,7 @@ def gen_floor_light():
               "properties": ["shade"], "conditions": [{"condition": "minecraft:inverted", "term": {"condition": "minecraft:block_state_property",
               "block": block, "properties": {"shade": "none"}}}]}]}],
           "conditions": [{"condition": "minecraft:survives_explosion"}]}], "random_sequence": f"{NS}:blocks/floor_light"})
-    write(f"{RES}/data/minecraft/tags/block/mineable/pickaxe.json", {"values": [block]})
+    write(f"{ERA}/data/minecraft/tags/block/mineable/pickaxe.json", {"values": [block]})
 
 def gen_blockstates():
     out = f"{ASSETS}/blockstates"
@@ -229,7 +231,7 @@ def gen_blockstates():
         write(f"{out}/{name}.json", {"multipart": parts})
 
 def gen_items():
-    out = f"{ASSETS}/items"
+    out = f"{ERA_ASSETS}/items"
     shutil.rmtree(out, ignore_errors=True)
     for name in list(LIGHTS) + ["floor_lamp"]:
         base = "floor_lamp_item" if name == "floor_lamp" else name
@@ -244,7 +246,7 @@ def gen_items():
                      "fallback": light}
         write(f"{out}/{name}.json", {"model": {"type": "minecraft:composite", "models": [housing, light]}})
     write(f"{out}/bulb.json", {"model": {"type": "minecraft:model", "model": f"{NS}:item/bulb"}})
-    write(f"{ASSETS}/models/item/bulb.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"{NS}:item/bulb"}})
+    write(f"{ERA_ASSETS}/models/item/bulb.json", {"parent": "minecraft:item/generated", "textures": {"layer0": f"{NS}:item/bulb"}})
 
 def gen_loot():
     out = f"{DATA}/loot_table/blocks"
@@ -325,8 +327,8 @@ def gen_guide_recipe():
 
 def gen_tags():
     old = [{"id": "muchmorestorage:screwdriver", "required": False}, {"id": "morelighting:screwdriver", "required": False}]
-    write(f"{RES}/data/c/tags/item/tools/screwdriver.json", {"values": old})
-    write(f"{RES}/data/workshopcore/tags/item/screwdrivers.json", {"values": [{"id": "morelighting:screwdriver", "required": False}]})
+    write(f"{ERA}/data/c/tags/item/tools/screwdriver.json", {"values": old})
+    write(f"{ERA}/data/workshopcore/tags/item/screwdrivers.json", {"values": [{"id": "morelighting:screwdriver", "required": False}]})
 
 def gen_lang():
     names = {"ceiling_light": "Ceiling Light", "pendant_light": "Pendant Light", "downlight": "Recessed Downlight",

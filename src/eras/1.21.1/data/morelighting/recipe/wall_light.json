@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "N ",
+    "NB",
+    "N "
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "B": {
+      "item": "morelighting:bulb"
+    }
+  },
+  "result": {
+    "id": "morelighting:wall_light",
+    "count": 1
+  }
+}
