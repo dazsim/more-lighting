@@ -7,7 +7,7 @@ version = "${version}"
 displayName = "${mod_name}"
 authors = "${mod_author}"
 description = '''${description}'''
-logoFile = "morelighting_logo.png"
+${logo_key} = "morelighting_logo.png"
 [[dependencies.${mod_id}]]
 modId = "neoforge"
 type = "required"

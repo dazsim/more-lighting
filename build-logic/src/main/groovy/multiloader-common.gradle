@@ -51,6 +51,7 @@ processResources {
             'neoforge_version_range'       : neoforge_version_range,
             'neoforge_loader_version_range': neoforge_loader_version_range,
             'credits'                      : credits,
+            'logo_key'                     : minecraft_version.tokenize('.').with { (it[0] as int) > 26 || ((it[0] as int) == 26 && (it[1] as int) >= 2) } ? 'iconFile' : 'logoFile',
             'java_version'                 : java_version
     ]
 
