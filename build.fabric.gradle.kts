@@ -61,7 +61,7 @@ java {
     toolchain.languageVersion = JavaLanguageVersion.of(requiredJava.majorVersion)
 }
 
-// 26.4 loot tables: "condition" and "modifier" keyed by "type", block_state_property became match_block
+// 26.3+ loot tables: "condition" and "modifier" keyed by "type", block_state_property became match_block
 @Suppress("UNCHECKED_CAST")
 fun lootTablesTo264(dir: File) {
     fun cond(c: Map<String, Any?>): Map<String, Any?> {
@@ -135,7 +135,8 @@ tasks {
                 filter { line -> line.replace("\"recipe\": \"$modId:", "\"recipes\": \"$modId:") }
             }
         }
-        if (sc.current.parsed >= "26.4") {
+        // 26.3 already uses the new loot table format
+        if (sc.current.parsed >= "26.3") {
             val lootDir = destinationDir.resolve("data/$modId/loot_table")
             doLast { lootTablesTo264(lootDir) }
         }
